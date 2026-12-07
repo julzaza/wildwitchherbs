@@ -18,3 +18,84 @@
     })(window, document, "clarity", "script", "wg1a034rmf");
 </script>
 
+
+<!-- Wild Witch Herbs: Clarity + GA4 conversion journey events -->
+<script>
+(function () {
+  function trackEvent(name, details) {
+    if (typeof window.clarity === "function") window.clarity("event", name);
+    if (typeof window.gtag === "function") {
+      window.gtag("event", name, Object.assign({ event_category: "engagement" }, details || {}));
+    }
+  }
+
+  function trackTag(key, value) {
+    if (typeof window.clarity === "function" && value) {
+      window.clarity("set", key, String(value).slice(0, 100));
+    }
+  }
+
+  function isProductPage(path) {
+    return /\/shop\/?$|fertility|home-protection|anxiety|herbal-remedies-for-anxiety/.test(path);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    if (isProductPage(window.location.pathname)) {
+      trackEvent("product_page_view", { page_path: window.location.pathname });
+    }
+  });
+
+  document.addEventListener("click", function (event) {
+    var el = event.target.closest("a, button, [role='button']");
+    if (!el) return;
+
+    var href = el.href || el.getAttribute("href") || "";
+    var text = (el.innerText || el.getAttribute("aria-label") || el.title || "").trim();
+    var path = "";
+    try { path = new URL(href, window.location.href).pathname; } catch (e) {}
+
+    trackTag("clicked_element", text || el.tagName.toLowerCase());
+
+    if (/gumroad\.com/i.test(href)) {
+      trackEvent("gumroad_click", {
+        link_url: href,
+        link_text: text,
+        page_path: window.location.pathname
+      });
+      trackEvent("product_cta_click", {
+        link_url: href,
+        link_text: text,
+        page_path: window.location.pathname
+      });
+      trackTag("conversion_step", "gumroad_outbound");
+      return;
+    }
+
+    if (/\/assets\/images\/.*(preview|fertility|protection|anxiety)/i.test(href)) {
+      trackEvent("product_preview_click", { link_url: href, page_path: window.location.pathname });
+    }
+
+    if (/\/shop\/?$/i.test(path)) {
+      trackEvent("shop_navigation_click", { page_path: window.location.pathname });
+    }
+
+    if (/fertility|home-protection|anxiety|herbal-remedies-for-anxiety/i.test(path)) {
+      trackEvent("product_cta_click", { link_url: href, link_text: text, page_path: window.location.pathname });
+    }
+  }, true);
+
+  document.addEventListener("submit", function (event) {
+    var form = event.target;
+    var signature = [
+      form.action || "",
+      form.id || "",
+      form.className || "",
+      form.getAttribute("data-form") || ""
+    ].join(" ");
+    if (/kit\.com|convertkit|ck\.page|kit-form/i.test(signature)) {
+      trackEvent("email_signup_submit", { form_id: form.id || "kit_form", page_path: window.location.pathname });
+      trackTag("conversion_step", "email_signup_submitted");
+    }
+  }, true);
+})();
+</script>
