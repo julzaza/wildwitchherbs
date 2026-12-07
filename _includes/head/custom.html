@@ -24,7 +24,7 @@
 (function () {
   var guidePath = "/fertility-magic-4-month-folk-system/";
   var fertilityArticlePattern = /fertility|womb|menstrual|blood-offering/i;
-  var fertilityGumroadPattern = /wildwitchherbs\\.gumroad\\.com\\/l\\/fertility-magic/i;
+  var fertilityGumroadPattern = /wildwitchherbs\.gumroad\.com\/l\/fertility-magic/i;
   var path = window.location.pathname || "/";
   var isGuidePage = path === guidePath;
   var isFertilityArticle = !isGuidePage && fertilityArticlePattern.test(path);
@@ -109,7 +109,7 @@
       form.getAttribute("data-form") || ""
     ].join(" ");
 
-    if (/kit\\.com|convertkit|ck\\.page|formkit/i.test(signature)) {
+    if (/kit\.com|convertkit|ck\.page|formkit/i.test(signature)) {
       sendFunnelEvent("kit_form_submit", {
         form_id: form.id || "kit_form"
       });
