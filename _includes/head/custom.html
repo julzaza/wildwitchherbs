@@ -19,69 +19,85 @@
 </script>
 
 
-<!-- Wild Witch Herbs: Clarity + GA4 conversion journey events -->
+<!-- Wild Witch Herbs: fertility conversion funnel tracking -->
 <script>
 (function () {
-  function trackEvent(name, details) {
-    if (typeof window.clarity === "function") window.clarity("event", name);
+  var guidePath = "/fertility-magic-4-month-folk-system/";
+  var fertilityArticlePattern = /fertility|womb|menstrual|blood-offering/i;
+  var fertilityGumroadPattern = /wildwitchherbs\\.gumroad\\.com\\/l\\/fertility-magic/i;
+  var path = window.location.pathname || "/";
+  var isGuidePage = path === guidePath;
+  var isFertilityArticle = !isGuidePage && fertilityArticlePattern.test(path);
+
+  function sendFunnelEvent(name, params) {
+    var payload = Object.assign({
+      content_group: "fertility",
+      page_path: path
+    }, params || {});
+
+    if (typeof window.clarity === "function") {
+      window.clarity("event", name);
+    }
     if (typeof window.gtag === "function") {
-      window.gtag("event", name, Object.assign({ event_category: "engagement" }, details || {}));
+      window.gtag("event", name, payload);
     }
   }
 
-  function trackTag(key, value) {
-    if (typeof window.clarity === "function" && value) {
-      window.clarity("set", key, String(value).slice(0, 100));
-    }
-  }
-
-  function isProductPage(path) {
-    return /\/shop\/?$|fertility|home-protection|anxiety|herbal-remedies-for-anxiety/.test(path);
+  function isFertilityGumroadLink(href) {
+    return fertilityGumroadPattern.test(href || "");
   }
 
   document.addEventListener("DOMContentLoaded", function () {
-    if (isProductPage(window.location.pathname)) {
-      trackEvent("product_page_view", { page_path: window.location.pathname });
+    if (isGuidePage) {
+      sendFunnelEvent("fertility_guide_page_view");
+    } else if (isFertilityArticle) {
+      sendFunnelEvent("fertility_article_view");
+    }
+
+    if (path === "/thank-you/") {
+      sendFunnelEvent("email_signup_confirmation_page_view");
+    }
+
+    var offerLinks = Array.prototype.slice.call(
+      document.querySelectorAll('a[href*="wildwitchherbs.gumroad.com/l/fertility-magic"]')
+    );
+
+    if (!offerLinks.length) return;
+
+    if ("IntersectionObserver" in window) {
+      var seenOffers = new WeakSet();
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting || seenOffers.has(entry.target)) return;
+          seenOffers.add(entry.target);
+          sendFunnelEvent("fertility_offer_view", {
+            offer_position: entry.target.getAttribute("data-offer-position") ||
+              (offerLinks.indexOf(entry.target) === 0 ? "first" : "later"),
+            offer_text: (entry.target.innerText || entry.target.getAttribute("aria-label") || "").trim()
+          });
+          observer.unobserve(entry.target);
+        });
+      }, { threshold: 0.25 });
+
+      offerLinks.forEach(function (link) { observer.observe(link); });
+    } else {
+      sendFunnelEvent("fertility_offer_view", {
+        offer_position: "visibility_api_unavailable",
+        offer_count: offerLinks.length
+      });
     }
   });
 
   document.addEventListener("click", function (event) {
-    var el = event.target.closest("a, button, [role='button']");
-    if (!el) return;
+    var link = event.target.closest("a[href]");
+    if (!link || !isFertilityGumroadLink(link.href)) return;
 
-    var href = el.href || el.getAttribute("href") || "";
-    var text = (el.innerText || el.getAttribute("aria-label") || el.title || "").trim();
-    var path = "";
-    try { path = new URL(href, window.location.href).pathname; } catch (e) {}
-
-    trackTag("clicked_element", text || el.tagName.toLowerCase());
-
-    if (/gumroad\.com/i.test(href)) {
-      trackEvent("gumroad_click", {
-        link_url: href,
-        link_text: text,
-        page_path: window.location.pathname
-      });
-      trackEvent("product_cta_click", {
-        link_url: href,
-        link_text: text,
-        page_path: window.location.pathname
-      });
-      trackTag("conversion_step", "gumroad_outbound");
-      return;
-    }
-
-    if (/\/assets\/images\/.*(preview|fertility|protection|anxiety)/i.test(href)) {
-      trackEvent("product_preview_click", { link_url: href, page_path: window.location.pathname });
-    }
-
-    if (/\/shop\/?$/i.test(path)) {
-      trackEvent("shop_navigation_click", { page_path: window.location.pathname });
-    }
-
-    if (/fertility|home-protection|anxiety|herbal-remedies-for-anxiety/i.test(path)) {
-      trackEvent("product_cta_click", { link_url: href, link_text: text, page_path: window.location.pathname });
-    }
+    sendFunnelEvent("fertility_buy_click", {
+      item_id: "fertility-magic",
+      item_name: "Fertility Magic: The 4-Month Folk System",
+      link_url: link.href,
+      link_text: (link.innerText || link.getAttribute("aria-label") || "").trim()
+    });
   }, true);
 
   document.addEventListener("submit", function (event) {
@@ -92,9 +108,11 @@
       form.className || "",
       form.getAttribute("data-form") || ""
     ].join(" ");
-    if (/kit\.com|convertkit|ck\.page|kit-form/i.test(signature)) {
-      trackEvent("email_signup_submit", { form_id: form.id || "kit_form", page_path: window.location.pathname });
-      trackTag("conversion_step", "email_signup_submitted");
+
+    if (/kit\\.com|convertkit|ck\\.page|formkit/i.test(signature)) {
+      sendFunnelEvent("kit_form_submit", {
+        form_id: form.id || "kit_form"
+      });
     }
   }, true);
 })();
