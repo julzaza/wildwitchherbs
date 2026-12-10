@@ -91,6 +91,12 @@
         item_name: product.name,
         offer_page: path
       });
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "view_item", {
+          currency: "EUR",
+          items: [{ item_id: product.id, item_name: product.name, item_category: product.category }]
+        });
+      }
       // Preserve the existing fertility funnel event name for historical comparisons.
       if (product.id === "fertility-magic") {
         send("fertility_guide_page_view", { item_id: product.id, item_name: product.name });
@@ -185,6 +191,12 @@
       };
       send("product_buy_button_click", clickParams);
       send("gumroad_outbound_click", clickParams);
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "select_item", {
+          item_list_name: "Wild Witch Herbs product offers",
+          items: [{ item_id: linkedProduct.id, item_name: linkedProduct.name, item_category: linkedProduct.category }]
+        });
+      }
       if (linkedProduct.id === "fertility-magic") send("fertility_buy_click", clickParams);
       return;
     }
@@ -194,6 +206,17 @@
         item_id: product.id,
         preview_alt: (link.querySelector("img").alt || "").slice(0, 120)
       });
+    }
+  }, true);
+
+  // Track actual same-page form submissions as intent, not confirmed subscriptions.
+  document.addEventListener("submit", function (event) {
+    var form = event.target;
+    var signature = [form.action || "", form.id || "", form.className || "",
+      form.getAttribute("data-form") || ""].join(" ");
+    if (/kit\\.com|convertkit|ck\\.page|formkit|kit-form/i.test(signature) ||
+        form.querySelector('[name="email"], input[type="email"]')) {
+      send("kit_form_submit", { form_id: form.id || "embedded_signup_form" });
     }
   }, true);
 
