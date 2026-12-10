@@ -19,100 +19,206 @@
 </script>
 
 
-<!-- Wild Witch Herbs: fertility conversion funnel tracking -->
+<!-- Wild Witch Herbs: product and content funnel tracking -->
 <script>
 (function () {
-  var guidePath = "/fertility-magic-4-month-folk-system/";
-  var fertilityArticlePattern = /fertility|womb|menstrual|blood-offering/i;
-  var fertilityGumroadPattern = /wildwitchherbs\.gumroad\.com\/l\/fertility-magic/i;
+  if (window.wwhTrackingInitialized) return;
+  window.wwhTrackingInitialized = true;
+
+  var products = {
+    "/fertility-magic-4-month-folk-system/": {
+      id: "fertility-magic",
+      name: "Fertility Magic: The 4-Month Folk System",
+      gumroad: "fertility-magic",
+      category: "fertility"
+    },
+    "/home-protection-herbal-rituals-guide/": {
+      id: "home-protection",
+      name: "Herbal Home Protection Guide",
+      gumroad: "witchy-protective-herbs-for-the-home",
+      category: "protection"
+    },
+    "/herbal-remedies-for-anxiety-and-emotional-stability-guide/": {
+      id: "anxiety-herbal-guide",
+      name: "Herbal Remedies for Anxiety Guide",
+      gumroad: "herbal-remedies-for-anxiety",
+      category: "herbalism"
+    }
+  };
+
   var path = window.location.pathname || "/";
-  var isGuidePage = path === guidePath;
-  var isFertilityArticle = !isGuidePage && fertilityArticlePattern.test(path);
+  var product = products[path] || null;
+  var articleCategory = /fertility|womb|menstrual|blood-offering/i.test(path) ? "fertility" :
+    (/protection|protective|threshold/i.test(path) ? "protection" : "general");
 
-  function sendFunnelEvent(name, params) {
+  function send(name, params) {
     var payload = Object.assign({
-      content_group: "fertility",
-      page_path: path
+      page_path: path,
+      page_title: document.title,
+      content_category: product ? product.category : articleCategory
     }, params || {});
-
-    if (typeof window.clarity === "function") {
-      window.clarity("event", name);
-    }
-    if (typeof window.gtag === "function") {
-      window.gtag("event", name, payload);
-    }
+    if (typeof window.gtag === "function") window.gtag("event", name, payload);
+    if (typeof window.clarity === "function") window.clarity("event", name);
   }
 
-  function isFertilityGumroadLink(href) {
-    return fertilityGumroadPattern.test(href || "");
+  function getProductForUrl(href) {
+    var value = href || "";
+    for (var key in products) {
+      if (Object.prototype.hasOwnProperty.call(products, key) &&
+          value.indexOf("wildwitchherbs.gumroad.com/l/" + products[key].gumroad) !== -1) {
+        return products[key];
+      }
+    }
+    return null;
+  }
+
+  function linkPosition(link) {
+    var explicit = link.getAttribute("data-offer-position");
+    if (explicit) return explicit;
+    var links = Array.prototype.slice.call(document.querySelectorAll('a[href*="gumroad.com/l/"]'));
+    var index = links.indexOf(link);
+    return index === 0 ? "first" : (index >= 0 ? "later_" + (index + 1) : "unknown");
+  }
+
+  function linkLabel(link) {
+    return (link.innerText || link.getAttribute("aria-label") || link.title || "").trim().slice(0, 120);
   }
 
   document.addEventListener("DOMContentLoaded", function () {
-    if (isGuidePage) {
-      sendFunnelEvent("fertility_guide_page_view");
-    } else if (isFertilityArticle) {
-      sendFunnelEvent("fertility_article_view");
+    if (product) {
+      send("product_offer_page_view", {
+        item_id: product.id,
+        item_name: product.name,
+        offer_page: path
+      });
+      // Preserve the existing fertility funnel event name for historical comparisons.
+      if (product.id === "fertility-magic") {
+        send("fertility_guide_page_view", { item_id: product.id, item_name: product.name });
+      }
+    } else if (articleCategory !== "general") {
+      send("topic_article_view", { content_category: articleCategory });
+      if (articleCategory === "fertility") send("fertility_article_view");
     }
 
     if (path === "/thank-you/") {
-      sendFunnelEvent("email_signup_confirmation_page_view");
+      // This confirms arrival at the thank-you page, not double-opt-in confirmation.
+      send("newsletter_signup_thankyou_view");
     }
 
-    var offerLinks = Array.prototype.slice.call(
-      document.querySelectorAll('a[href*="wildwitchherbs.gumroad.com/l/fertility-magic"]')
+    var gumroadLinks = Array.prototype.slice.call(
+      document.querySelectorAll('a[href*="wildwitchherbs.gumroad.com/l/"]')
     );
 
-    if (!offerLinks.length) return;
-
-    if ("IntersectionObserver" in window) {
-      var seenOffers = new WeakSet();
+    if ("IntersectionObserver" in window && gumroadLinks.length) {
+      var seen = new WeakSet();
       var observer = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
-          if (!entry.isIntersecting || seenOffers.has(entry.target)) return;
-          seenOffers.add(entry.target);
-          sendFunnelEvent("fertility_offer_view", {
-            offer_position: entry.target.getAttribute("data-offer-position") ||
-              (offerLinks.indexOf(entry.target) === 0 ? "first" : "later"),
-            offer_text: (entry.target.innerText || entry.target.getAttribute("aria-label") || "").trim()
-          });
+          if (!entry.isIntersecting || seen.has(entry.target)) return;
+          seen.add(entry.target);
+          var linkedProduct = getProductForUrl(entry.target.href);
+          if (!linkedProduct) return;
+          var params = {
+            item_id: linkedProduct.id,
+            item_name: linkedProduct.name,
+            offer_position: linkPosition(entry.target),
+            offer_text: linkLabel(entry.target)
+          };
+          send("product_offer_cta_impression", params);
+          if (linkedProduct.id === "fertility-magic") send("fertility_offer_view", params);
           observer.unobserve(entry.target);
         });
       }, { threshold: 0.25 });
+      gumroadLinks.forEach(function (link) { observer.observe(link); });
+    }
 
-      offerLinks.forEach(function (link) { observer.observe(link); });
-    } else {
-      sendFunnelEvent("fertility_offer_view", {
-        offer_position: "visibility_api_unavailable",
-        offer_count: offerLinks.length
+    // Measure meaningful reading depth on sales pages and topic articles.
+    if (product || articleCategory !== "general") {
+      var milestones = [50, 75, 90];
+      var sentDepth = {};
+      var scrollTimer;
+      function checkDepth() {
+        var doc = document.documentElement;
+        var maxScroll = Math.max(doc.scrollHeight, document.body.scrollHeight) - window.innerHeight;
+        if (maxScroll <= 0) return;
+        var depth = Math.round((window.scrollY / maxScroll) * 100);
+        milestones.forEach(function (point) {
+          if (depth >= point && !sentDepth[point]) {
+            sentDepth[point] = true;
+            send("content_scroll_depth", {
+              scroll_depth: point,
+              item_id: product ? product.id : undefined
+            });
+          }
+        });
+      }
+      window.addEventListener("scroll", function () {
+        window.clearTimeout(scrollTimer);
+        scrollTimer = window.setTimeout(checkDepth, 150);
+      }, { passive: true });
+      checkDepth();
+
+      [30, 60].forEach(function (seconds) {
+        window.setTimeout(function () {
+          if (!document.hidden) {
+            send("content_engaged_time", {
+              engagement_seconds: seconds,
+              item_id: product ? product.id : undefined
+            });
+          }
+        }, seconds * 1000);
       });
     }
   });
 
   document.addEventListener("click", function (event) {
-    var link = event.target.closest("a[href]");
-    if (!link || !isFertilityGumroadLink(link.href)) return;
+    var link = event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link) return;
 
-    sendFunnelEvent("fertility_buy_click", {
-      item_id: "fertility-magic",
-      item_name: "Fertility Magic: The 4-Month Folk System",
-      link_url: link.href,
-      link_text: (link.innerText || link.getAttribute("aria-label") || "").trim()
-    });
+    var linkedProduct = getProductForUrl(link.href);
+    if (linkedProduct) {
+      var clickParams = {
+        item_id: linkedProduct.id,
+        item_name: linkedProduct.name,
+        link_url: link.href,
+        link_text: linkLabel(link),
+        offer_position: linkPosition(link)
+      };
+      send("product_buy_button_click", clickParams);
+      send("gumroad_outbound_click", clickParams);
+      if (linkedProduct.id === "fertility-magic") send("fertility_buy_click", clickParams);
+      return;
+    }
+
+    if (product && link.querySelector("img")) {
+      send("product_sample_preview_open", {
+        item_id: product.id,
+        preview_alt: (link.querySelector("img").alt || "").slice(0, 120)
+      });
+    }
   }, true);
 
-  document.addEventListener("submit", function (event) {
-    var form = event.target;
-    var signature = [
-      form.action || "",
-      form.id || "",
-      form.className || "",
-      form.getAttribute("data-form") || ""
-    ].join(" ");
+  // Track newsletter form intent without collecting email addresses or other personal data.
+  document.addEventListener("focusin", function (event) {
+    var form = event.target.closest ? event.target.closest("form") : null;
+    if (!form || form.dataset.wwhSignupStarted) return;
+    var signature = [form.action || "", form.id || "", form.className || "",
+      form.getAttribute("data-form") || ""].join(" ");
+    if (/kit\.com|convertkit|ck\.page|formkit|kit-form/i.test(signature) ||
+        form.querySelector('[name="email"], input[type="email"]')) {
+      form.dataset.wwhSignupStarted = "1";
+      send("newsletter_signup_start", { form_id: form.id || "embedded_signup_form" });
+    }
+  }, true);
 
-    if (/kit\.com|convertkit|ck\.page|formkit/i.test(signature)) {
-      sendFunnelEvent("kit_form_submit", {
-        form_id: form.id || "kit_form"
-      });
+  document.addEventListener("click", function (event) {
+    var button = event.target.closest ? event.target.closest('button, input[type="submit"]') : null;
+    if (!button) return;
+    var form = button.closest("form");
+    if (!form) return;
+    var signature = [form.action || "", form.id || "", form.className || ""].join(" ");
+    if (/kit\.com|convertkit|ck\.page|formkit|kit-form/i.test(signature) ||
+        form.querySelector('[name="email"], input[type="email"]')) {
+      send("newsletter_signup_submit_click", { form_id: form.id || "embedded_signup_form" });
     }
   }, true);
 })();
