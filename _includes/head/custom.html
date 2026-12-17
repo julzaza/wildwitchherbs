@@ -127,7 +127,8 @@
             item_id: linkedProduct.id,
             item_name: linkedProduct.name,
             offer_position: linkPosition(entry.target),
-            offer_text: linkLabel(entry.target)
+            link_text: linkLabel(entry.target),
+            offer_text: linkLabel(entry.target) // keep the legacy parameter for historical comparisons
           };
           send("product_offer_cta_impression", params);
           if (linkedProduct.id === "fertility-magic") send("fertility_offer_view", params);
