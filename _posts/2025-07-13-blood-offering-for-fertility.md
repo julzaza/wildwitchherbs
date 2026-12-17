@@ -9,13 +9,13 @@ categories:
   - folklore-ancestral
 tags:
   - menstrual magic
-  - fertility rituals
-  - white moon
-  - red moon
+  - fertility folk rituals
+  - menstrual blood ritual
+  - period blood magic
   - womb magic
-  - blood magic
-  - feminine power
-  - ancestral magic
+  - blood witchcraft
+  - period blood witchcraft
+  - fertility moon magic
 
 image_mobile: /assets/images/heroes/blood-offering-for-fertility/800x1000px-twig-near-jar-with-petals(1).webp
 image_desktop_1280: /assets/images/heroes/blood-offering-for-fertility/1280x400px-twig-near-jar-with-petals copy.webp
@@ -79,9 +79,41 @@ Women on the Red Moon path may use their bleeding time for **shadow work, magica
 
   *Whether you bleed with the White or Red Moon, your ritual is valid, powerful, and sacred.*
 
-Deepen your lunar magic with **[Full Moon Rituals with Sacred Herbs](/full-moon-rituals/)**, aligning your offerings with the moon’s energy.
+---
 
-Learn a full step-by-step guide for returning menstrual blood to the Earth in **[Blood and Soil: The Old Magic of Menstrual Offerings](/menstrual-blood-earth-ritual/)**.
+## ✧ A Simple Blood Offering Fertility Ritual
+
+You’ll need:
+- A quiet outdoor space (your garden, a forest, or a potted plant)
+- Your menstrual blood (fresh or saved), or a symbolic substitute
+- A small bowl of water and a sprig of rosemary or raspberry leaf
+
+**Ritual Steps:**
+1. Wait until the New Moon *or* the night you bleed—whichever feels most aligned.
+2. Cast a circle if you like, or simply breathe deeply and call your ancestors, womb spirits, or the Earth herself.
+3. Pour your blood onto the soil with these or your own words:
+
+*“From my body to the Earth, from my blood to the roots.  
+  I return this life-force to feed what will grow.  
+  Fertility within me, around me, and beyond me—  
+  As above, so below. So mote it be.”*
+
+4. Dip your fingers in the water and anoint your lower belly or feet. Let the rosemary brush over your skin.
+5. Sit in silence, or sing to the Earth if you feel moved.
+
+---
+## ✧ Begin the 4-Month Fertility Journey
+
+If you're looking for more than a single ritual, I've created the **[Fertility Ritual Folk Guide: a 4-Month Folk System](https://wildwitchherbs.gumroad.com/l/fertility-magic)**, a 92-page collection of traditional Slavic & Balkan fertility folklore, herbal wisdom, and ancestral rituals.
+
+Inside you'll discover:
+
+- a guided 4-month fertility journey with weekly rituals
+- herbal tea blend recipes 
+- fertility baths, charms, petitions, and Earth offerings
+- rituals to support hope and healing after pregnancy loss or miscarriage
+- Slavic and Balkan folk customs for conception and protection
+- printable ritual pages to help you follow the journey from beginning to end
 
 ---
 
@@ -115,42 +147,6 @@ That last method is actually much closer to how older folk practices worked: les
 
 ---
 
-## ✧ A Simple Blood Offering Fertility Ritual
-
-You’ll need:
-- A quiet outdoor space (your garden, a forest, or a potted plant)
-- Your menstrual blood (fresh or saved), or a symbolic substitute
-- A small bowl of water and a sprig of rosemary or raspberry leaf
-
-**Ritual Steps:**
-1. Wait until the New Moon *or* the night you bleed—whichever feels most aligned.
-2. Cast a circle if you like, or simply breathe deeply and call your ancestors, womb spirits, or the Earth herself.
-3. Pour your blood onto the soil with these or your own words:
-
-*“From my body to the Earth, from my blood to the roots.  
-  I return this life-force to feed what will grow.  
-  Fertility within me, around me, and beyond me—  
-  As above, so below. So mote it be.”*
-
-4. Dip your fingers in the water and anoint your lower belly or feet. Let the rosemary brush over your skin.
-5. Sit in silence, or sing to the Earth if you feel moved.
-
----
-## ✧ Begin the 4-Month Fertility Journey
-
-If you're looking for a complete fertility practice rather than a single ritual, I've created the **[Fertility Ritual Folk Guide: a 4-Month Folk System](https://wildwitchherbs.gumroad.com/l/fertility-magic)**, a 92-page collection of traditional Slavic & Balkan fertility folklore, herbal wisdom, and ancestral rituals.
-
-Inside you'll discover:
-
-- a guided four-month fertility cycle with weekly rituals that gently build upon one another
-- herbal tea blend recipes inspired by traditional women's herbs
-- fertility baths, charms, petitions, and Earth offerings
-- rituals to support hope after pregnancy loss or miscarriage
-- Slavic and Balkan folk customs for conception and protection
-- printable ritual pages to help you follow the journey from beginning to end
-
----
-
 ## ✧ Final Thoughts
 
 The ritual of offering menstrual blood to the Earth is not a relic, it’s a remembered way of living in **intimate rhythm with nature**. It speaks to the **sacred ecology** of body and soil, womb and seed.
@@ -160,6 +156,10 @@ Whether your desire is for a child, a creative harvest, or deeper spiritual conn
 Let the Earth receive what you no longer need. Let her feed you in return.
 
 Discover other **[Folk Fertility Rituals](/folk-fertility-rituals/)** witches practice. These are not just for conception, but for new ideas, new beginnings and creations. 
+
+Deepen your lunar magic with **[Full Moon Rituals with Sacred Herbs](/full-moon-rituals/)**, aligning your offerings with the moon’s energy.
+
+Learn a full step-by-step guide for returning menstrual blood to the Earth in **[Blood and Soil: The Old Magic of Menstrual Offerings](/menstrual-blood-earth-ritual/)**.
 
 ---
 
@@ -180,3 +180,4 @@ Discover other **[Folk Fertility Rituals](/folk-fertility-rituals/)** witches pr
 **Q: Why offer menstrual blood to the Earth?**  
 **A:** It nourishes the soil, honors your body, connects with ancestors, and amplifies fertility—whether for your body, creativity, or the land. It’s a sacred act of reciprocity with nature.
 
+---
