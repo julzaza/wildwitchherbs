@@ -108,11 +108,11 @@ If you're looking for more than a single ritual, I've created the **[Fertility R
 
 Inside you'll discover:
 
+- Slavic and Balkan folk customs for conception and protection
 - a guided 4-month fertility journey with weekly rituals
 - herbal tea blend recipes 
 - fertility baths, charms, petitions, and Earth offerings
 - rituals to support hope and healing after pregnancy loss or miscarriage
-- Slavic and Balkan folk customs for conception and protection
 - printable ritual pages to help you follow the journey from beginning to end
 
 ---
