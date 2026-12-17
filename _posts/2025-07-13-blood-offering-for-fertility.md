@@ -89,7 +89,7 @@ You’ll need:
 - A small bowl of water and a sprig of rosemary or raspberry leaf
 
 **Ritual Steps:**
-1. Wait until the New Moon *or* the night you bleed—whichever feels most aligned.
+1. Wait until the New Moon *or* the night you bleed, whichever feels most aligned.
 2. Cast a circle if you like, or simply breathe deeply and call your ancestors, womb spirits, or the Earth herself.
 3. Pour your blood onto the soil with these or your own words:
 
