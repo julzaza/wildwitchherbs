@@ -14,7 +14,7 @@ tags:
   - period blood magic
   - womb magic
   - blood witchcraft
-  - period blood witchcraft
+  - period blood spell
   - fertility moon magic
 
 image_mobile: /assets/images/heroes/blood-offering-for-fertility/800x1000px-twig-near-jar-with-petals(1).webp
