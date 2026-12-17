@@ -17,13 +17,11 @@ tags:
   - period blood spell
   - fertility moon magic
 
-image_mobile: /assets/images/heroes/blood-offering-for-fertility/800x1000px-twig-near-jar-with-petals(1).webp
-image_desktop_1280: /assets/images/heroes/blood-offering-for-fertility/1280x400px-twig-near-jar-with-petals copy.webp
-image_desktop_1920: /assets/images/heroes/blood-offering-for-fertility/1920x400px-twig-near-jar-with-petals.webp
-image_alt: "jar filled with deep red flower petals"
+image_mobile: /assets/images/heroes/blood-offering-for-fertility/801x1000px-russian-podzor-embroidery-woman-red (1).webp
+image_desktop_1280: /assets/images/heroes/blood-offering-for-fertility/1280x400px-russian-podzor-embroidery-woman-red.webp
 hero_overlay: true
 hero_overlay_opacity: 0.1
-teaser: /assets/images/heroes/blood-offering-for-fertility/800x1000px-twig-near-jar-with-petals(1).webp
+teaser: /assets/images/heroes/blood-offering-for-fertility/801x1000px-russian-podzor-embroidery-woman-red (1).webp
 featured: true
 
 faq:
