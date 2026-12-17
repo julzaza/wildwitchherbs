@@ -17,7 +17,7 @@ tags:
   - period blood spell
   - fertility moon magic
 
-image_mobile: /assets/images/heroes/blood-offering-for-fertility/800x1000px-russian-podzor-embroidery-woman-red (1).webp
+image_mobile: /assets/images/heroes/blood-offering-for-fertility/800x1000px-russian-podzor-embroidery-woman-red-mobile.webp
 image_desktop_1280: /assets/images/heroes/blood-offering-for-fertility/1280x400px-russian-podzor-embroidery-woman-red.webp
 image_alt: "Old Russian embroidery"
 teaser: /assets/images/heroes/blood-offering-for-fertility/800x1000px-russian-podzor-embroidery-woman-red (1).webp
