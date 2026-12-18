@@ -90,13 +90,14 @@ Women on the Red Moon path may use their bleeding time for **shadow work, magica
 
 ### The Ritual
 
-1. **Prepare the moon water.**
+**Prepare the moon water.**
+
 
    At dusk, fill your bowl with clean water and place it where the Moon can be reflected upon its surface. The Moon does not have to be full.
 
    Leave it for a bit there: let the bowl become a meeting place between the sky and the Earth.
 
-3. **Call upon the Earth and your ancestors.**
+**Call upon the Earth and your ancestors.**
 
    When your are ready to do the spell, find a quiet space outdoors and settle down. Breathe deeply and place both hands around the bowl. You may speak the names of your ancestors or simply address the Earth.
 
@@ -107,7 +108,7 @@ Women on the Red Moon path may use their bleeding time for **shadow work, magica
    *As the Earth receives the rain,*
    *let the Earth remember life.*
 
-4. **Give the water your offering.**
+**Give the water your offering.**
 
    If you are menstruating, add a few drops of fresh menstrual blood to the water.
 
@@ -115,7 +116,7 @@ Women on the Red Moon path may use their bleeding time for **shadow work, magica
 
    Watch the red colour unfold through the water.
 
-5. **Speak the offering.**
+**Speak the offering.**
 
    Hold the bowl in both hands and speak slowly:
 
@@ -133,7 +134,7 @@ Women on the Red Moon path may use their bleeding time for **shadow work, magica
    *From the Earth, through the body,*
    *and back to the Earth.”*
 
-6. **Offer the water to the Earth.**
+**Offer the water to the Earth.**
 
    Take the bowl to the base of a tree, plant or a patch of garden soil. Pour the offering gently onto the ground.
 
@@ -141,7 +142,7 @@ Women on the Red Moon path may use their bleeding time for **shadow work, magica
 
    **You aren't asking the Earth to give you something in exchange. You are acknowledging your place within the same living cycle.**
 
-7. **Close the ritual.**
+**Close the ritual.**
 
    Take three slow breaths. Leave the place quietly, without looking back for a sign or expecting an immediate result.
 
