@@ -87,12 +87,10 @@ You’ll need:
 
 **The Ritual:**
 1. Wait until the New Moon *or* the night you bleed, whichever feels most aligned.
-2. Cast a circle if you like, or simply breathe deeply and call your ancestors, womb spirits, or the Earth herself.
-3. Prepare the moon water: at dusk, fill your bowl with clean water and place it where the Moon can be reflected upon its surface.
-
-Pause and look into the water.
-
-In this ritual, the bowl becomes a small meeting place between the sky and the Earth: celestial water reflected in earthly water.
+2. Prepare the moon water: at dusk, fill your bowl with clean water and place it where the Moon can be reflected upon its surface.
+3. Cast a circle if you like, or simply breathe deeply and call your ancestors, womb spirits, or the Earth herself.
+   Pause and look into the water.
+   In this ritual, the bowl becomes a small meeting place between the sky and the Earth: celestial water reflected in earthly water.
 
 Say:
 
@@ -129,9 +127,7 @@ and back to the Earth.”*
 
 6. Offer the water to the Earth
 
-Take the bowl to the base of a tree or a patch of ordinary, non-edible garden soil.
-
-Pour the mixture gently onto the earth.
+Take the bowl to the base of a tree or a patch of ordinary, non-edible garden soil. Pour the mixture gently onto the earth.
 
 As you do, place your free hand against the soil and imagine the offering returning to the great cycle of growth, decay and renewal.
 
