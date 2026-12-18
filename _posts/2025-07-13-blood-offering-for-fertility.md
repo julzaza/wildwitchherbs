@@ -212,7 +212,7 @@ A: No. You can prepare moon water during any lunar phase. A New Moon can be chos
 
 **Q: What should I do with menstrual blood moon water after a ritual?**
 
-A: If you have used fresh menstrual blood, you can pour a small amount onto ordinary, non-edible garden soil in a private location, away from waterways, edible plants and animals. Do not drink it, store it for future use or apply it to your skin. If you used a symbolic substitute, you can dispose of it according to the ingredients used.
+A: If you have used fresh menstrual blood, you can pour a small amount onto garden soil in a private location, away from animals. Do not drink it or store it for future use.
 
 ---
 
