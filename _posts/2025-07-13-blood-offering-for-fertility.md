@@ -92,58 +92,58 @@ Women on the Red Moon path may use their bleeding time for **shadow work, magica
 
 - **Prepare the moon water.**
 
-   At dusk, fill your bowl with clean water and place it where the Moon can be reflected upon its surface. The Moon does not have to be full.
+At dusk, fill your bowl with clean water and place it where the Moon can be reflected upon its surface. The Moon does not have to be full.
 
-   Leave it for a bit there: let the bowl become a meeting place between the sky and the Earth.
+Leave it for a bit there: let the bowl become a meeting place between the sky and the Earth.
 
 -  **Call upon the Earth and your ancestors.**
   
 When your are ready to do the spell, find a quiet space outdoors and settle down. Breathe deeply and place both hands around the bowl. You may speak the names of your ancestors or simply address the Earth.
 
-   Say:
+Say:
 
-   *As the Moon looks into the water,*
-   *let the water remember the sky.*
-   *As the Earth receives the rain,*
-   *let the Earth remember life.*
+*As the Moon looks into the water,*
+*let the water remember the sky.*
+*As the Earth receives the rain,*
+*let the Earth remember life.*
 
 - **Give the water your offering.**
 
-   If you are menstruating, add a few drops of fresh menstrual blood to the water.
+If you are menstruating, add a few drops of fresh menstrual blood to the water.
 
-   If you are not bleeding, use a few drops of a symbolic substitute.
+If you are not bleeding, use a few drops of a symbolic substitute.
 
-   Watch the red colour unfold through the water.
+Watch the red colour unfold through the water.
 
 - **Speak the offering.**
 
-   Hold the bowl in both hands and speak slowly:
+Hold the bowl in both hands and speak slowly:
 
-   *“Blood of my body, water of the Moon,*
-   *what leaves me returns to the Earth.*
+*“Blood of my body, water of the Moon,*
+*what leaves me returns to the Earth.*
 
-   *As the roots drink, as the seeds awaken,*
-   *as the rain calls green life from the soil,*
-   *may the power of creation remain within me.*
+*As the roots drink, as the seeds awaken,*
+*as the rain calls green life from the soil,*
+*may the power of creation remain within me.*
 
-   *May my home be fruitful,*
-   *may my body be honoured,*
-   *may all that is ready to grow find its season.*
+*May my home be fruitful,*
+*may my body be honoured,*
+*may all that is ready to grow find its season.*
 
-   *From the Earth, through the body,*
-   *and back to the Earth.”*
+*From the Earth, through the body,*
+*and back to the Earth.”*
 
 - **Offer the water to the Earth.**
 
-   Take the bowl to the base of a tree, plant or a patch of garden soil. Pour the offering gently onto the ground.
+Take the bowl to the base of a tree, plant or a patch of garden soil. Pour the offering gently onto the ground.
 
-   As you do, place your free hand against the soil and imagine the offering returning to the great cycle of growth, decay and renewal.
+As you do, place your free hand against the soil and imagine the offering returning to the great cycle of growth, decay and renewal.
 
-   **You aren't asking the Earth to give you something in exchange. You are acknowledging your place within the same living cycle.**
+**You aren't asking the Earth to give you something in exchange. You are acknowledging your place within the same living cycle.**
 
 - **Close the ritual.**
 
-   Take three slow breaths. Leave the place quietly, without looking back for a sign or expecting an immediate result.
+Take three slow breaths. Leave the place quietly, without looking back for a sign or expecting an immediate result.
 
 ---
 
