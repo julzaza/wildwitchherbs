@@ -94,11 +94,11 @@ Women on the Red Moon path may use their bleeding time for **shadow work, magica
 
    At dusk, fill your bowl with clean water and place it where the Moon can be reflected upon its surface. The Moon does not have to be full.
 
-   Pause and look into the water. Let the bowl become a meeting place between the sky and the Earth.
+   Leave it for a bit there: let the bowl become a meeting place between the sky and the Earth.
 
-2. **Call upon the Earth and your ancestors.**
+3. **Call upon the Earth and your ancestors.**
 
-   Breathe deeply and place both hands around the bowl. You may speak the names of your ancestors or simply address the Earth.
+   When your are ready to do the spell, find a quiet space outdoors and settle down. Breathe deeply and place both hands around the bowl. You may speak the names of your ancestors or simply address the Earth.
 
    Say:
 
@@ -107,15 +107,15 @@ Women on the Red Moon path may use their bleeding time for **shadow work, magica
    *As the Earth receives the rain,*
    *let the Earth remember life.*
 
-3. **Give the water your offering.**
+4. **Give the water your offering.**
 
    If you are menstruating, add a few drops of fresh menstrual blood to the water.
 
-   If you are not bleeding, use a few drops of a symbolic substitute. If you have dried menstrual blood on a piece of cloth, let the cloth represent your offering rather than scraping it into the water.
+   If you are not bleeding, use a few drops of a symbolic substitute.
 
    Watch the red colour unfold through the water.
 
-4. **Speak the offering.**
+5. **Speak the offering.**
 
    Hold the bowl in both hands and speak slowly:
 
@@ -133,7 +133,7 @@ Women on the Red Moon path may use their bleeding time for **shadow work, magica
    *From the Earth, through the body,*
    *and back to the Earth.”*
 
-5. **Offer the water to the Earth.**
+6. **Offer the water to the Earth.**
 
    Take the bowl to the base of a tree, plant or a patch of garden soil. Pour the offering gently onto the ground.
 
@@ -141,7 +141,7 @@ Women on the Red Moon path may use their bleeding time for **shadow work, magica
 
    **You aren't asking the Earth to give you something in exchange. You are acknowledging your place within the same living cycle.**
 
-6. **Close the ritual.**
+7. **Close the ritual.**
 
    Take three slow breaths. Leave the place quietly, without looking back for a sign or expecting an immediate result.
 
@@ -169,26 +169,11 @@ No need to wait.
 If your cycle doesn’t align with the New Moon or if you no longer bleed, you can still perform the ritual meaningfully by:
 
 - **Collecting your blood** during your cycle and storing it until the New Moon (see instructions below)
-- **Using symbolic offerings** like red wine, beet juice, or sacred herbs (e.g., mugwort, yarrow)
+- **Using symbolic offerings** like red wine, beet juice
 - **Performing an energetic ritual** through visualization, prayer, or song
 - Honoring your **energetic womb space**, even if it no longer bleeds
 
 The key is **intention**, not timing. The blood carries meaning because *you give it meaning*.
-
---- 
-
-### Notes on Storing Blood for Rituals
-
-• **Short-term** (1–2 days max):  
-Keep it in a clean, sealed glass container in the fridge. This slows bacterial growth, but it’s still not something to store for long.
-
-• **Longer-term** (better method):  
-Let a small amount **dry completely** on clean natural material (like cotton cloth or paper). Once fully dried, it’s much safer and has been used traditionally in things like charm bags, petitions, or burned in ritual.
-
-• **Another traditional workaround**:  
-Instead of storing the blood itself, you can **link the working to your cycle**. For example, collect it during your period and use that time for intention-setting, then perform the fertility ritual during the appropriate moon phase using a symbolic link (like a written petition, thread, or stone you dedicated during your bleed).
-
-That last method is actually much closer to how older folk practices worked: less about preserving the physical substance, more about carrying the intention forward.
 
 ---
 
