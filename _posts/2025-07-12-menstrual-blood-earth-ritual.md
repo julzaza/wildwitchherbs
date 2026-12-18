@@ -52,7 +52,7 @@ Long before shame was stitched to the hem of a woman’s skirt, menstrual blood 
 In the old ways, it was said that **to give your blood to the soil was to speak directly to the Earth**.
 
 
-## Blood, Vineyards and Fruit Trees: Menstrual Offerings in Folk Tradition
+## Blood, Vineyards and Fruit Trees:
 
 In western Serbia, menstrual blood was not always something to discard without ceremony. Ethnographic research recorded by anthropologist Miroslava Malešević describes puberty rites in which a girl's first menstrual blood became part of **rituals concerned with fertility and her future as a mother**.
 
