@@ -12,7 +12,7 @@ tags:
   - fertility folk rituals
   - menstrual blood ritual
   - period blood magic
-  - womb magic
+  - period blood moon water
   - blood witchcraft
   - period blood spell
   - fertility moon magic
@@ -85,20 +85,64 @@ You’ll need:
 - Your menstrual blood (fresh or saved), or a symbolic substitute
 - A small bowl of water and a sprig of rosemary or raspberry leaf
 
-**Ritual Steps:**
+**The Ritual:**
 1. Wait until the New Moon *or* the night you bleed, whichever feels most aligned.
 2. Cast a circle if you like, or simply breathe deeply and call your ancestors, womb spirits, or the Earth herself.
-3. Pour your blood onto the soil with these or your own words:
+3. Prepare the moon water: at dusk, fill your bowl with clean water and place it where the Moon can be reflected upon its surface.
 
-*“From my body to the Earth, from my blood to the roots.  
-  I return this life-force to feed what will grow.  
-  Fertility within me, around me, and beyond me—  
-  As above, so below. So mote it be.”*
+Pause and look into the water.
 
-4. Dip your fingers in the water and anoint your lower belly or feet. Let the rosemary brush over your skin.
-5. Sit in silence, or sing to the Earth if you feel moved.
+In this ritual, the bowl becomes a small meeting place between the sky and the Earth: celestial water reflected in earthly water.
+
+Say:
+
+*“As the Moon looks into the water,
+let the water remember the sky.
+As the Earth receives the rain,
+let the Earth remember life.”*
+
+
+4. Give the water your offering:
+
+If you are menstruating, add just a few drops of fresh menstrual blood to the bowl. If you have dried blood on a piece of menstrual cloth, I would use the cloth itself as a symbolic reminder rather than trying to scrape dried material into the water.
+
+Watch the red colour unfold through the water.
+
+
+5. Speak the offering
+
+Hold the bowl in both hands and speak slowly:
+
+*“Blood of my body, water of the Moon,
+what leaves me returns to the Earth.
+
+As the roots drink, as the seeds awaken,
+as the rain calls green life from the soil,
+may the power of creation remain within me.
+
+May my home be fruitful,
+may my body be honoured,
+may all that is ready to grow find its season.
+
+From the Earth, through the body,
+and back to the Earth.”*
+
+6. Offer the water to the Earth
+
+Take the bowl to the base of a tree or a patch of ordinary, non-edible garden soil.
+
+Pour the mixture gently onto the earth.
+
+As you do, place your free hand against the soil and imagine the offering returning to the great cycle of growth, decay and renewal.
+
+You aren't asking the Earth to give you something in exchange. You are acknowledging your place within the same living cycle.
+
+Take three slow breaths.
+
+Leave the place quietly, without looking back for a sign or expecting an immediate result.
 
 ---
+
 ## ✧ Begin the 4-Month Fertility Journey
 
 If you're looking for more than a single ritual, I've created the **[Fertility Ritual Folk Guide: a 4-Month Folk System](https://wildwitchherbs.gumroad.com/l/fertility-magic)**, a 92-page collection of traditional Slavic & Balkan fertility folklore, herbal wisdom, and ancestral rituals.
