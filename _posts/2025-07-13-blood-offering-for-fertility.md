@@ -115,7 +115,7 @@ If you are not bleeding, use a few drops of a symbolic substitute.
 
 Watch the red colour unfold through the water.
 
-**Speak The Offering.**
+- **Speak The Offering.**
 
 Hold the bowl in both hands and speak slowly:
 
@@ -139,7 +139,7 @@ Take the bowl to the base of a tree, plant or a patch of garden soil. Pour the o
 
 As you do, place your free hand against the soil and imagine the offering returning to the great cycle of growth, decay and renewal.
 
-**You aren't asking the Earth to give you something in exchange. You are acknowledging your place within the same living cycle.**
+**You aren't asking the Earth** to give you something in exchange. You are acknowledging **your place within the same living cycle.**
 
 - **Close The Ritual.**
 
