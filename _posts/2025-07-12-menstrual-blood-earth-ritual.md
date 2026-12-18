@@ -61,11 +61,11 @@ In some villages, after washing her blood-stained clothes, a girl poured the wat
 
 These were not simply gestures of reverence towards the earth. They were **practical acts of folk magic**, concerned with fertility, the body and a girl's place in the community.
 
-Miroslava Malešević writes that, in the Serbian village traditions she studied, a girl was forbidden to enter the garden while menstruating. If she worked among the plants, fruit and vegetables, they were believed liable to be affected by plamenjača, a plant disease associated with dark red spots on leaves. The appearance of those spots could be taken as evidence that someone had broken the taboo.
+Miroslava Malešević writes that, in the Serbian village traditions she studied, **a girl was forbidden to enter the garden while menstruating**. If she worked among the plants, fruit and vegetables, they were believed liable to be affected by plamenjača, a plant disease associated with dark red spots on leaves. The appearance of those spots could be taken as **evidence that someone had broken the taboo**.
 
-A very different but equally revealing belief appears in ancient Roman writing. In *Natural History*, Pliny the Elder (first century AD) describes menstrual blood as harmful to grape must, seeds, grafts, garden plants and fruit. In Book XXVIII, he records a different belief: menstruating women walking through wheat fields were thought to drive away caterpillars, worms and beetles. He attributes that practice to reports from Cappadocia and other places. 
+A very different but equally revealing belief appears in ancient Roman writing. In *Natural History*, Pliny the Elder (first century AD) describes **menstrual blood as harmful to grape must, seeds, grafts, garden plants and fruit**. In Book XXVIII, he records a different belief: **menstruating women walking through wheat fields were thought to drive away caterpillars, worms and beetles**. He attributes that practice to reports from Cappadocia and other places. 
 
-The contrast is striking: the same bodily process could be associated with fertility and the continuation of family life, yet also feared as a force capable of disrupting the natural world.
+The contrast is striking: the same bodily process could be associated with fertility and the continuation of family life, yet also **feared as a force capable of disrupting the natural world**.
 
 Perhaps this is the more complicated history of menstrual blood: not simply sacred, not simply impure, but a substance to which people attributed extraordinary power over the boundaries between women, fertility, the land and the living world.
 
