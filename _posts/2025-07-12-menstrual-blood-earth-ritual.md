@@ -51,7 +51,6 @@ Long before shame was stitched to the hem of a woman’s skirt, menstrual blood 
 
 In the old ways, it was said that **to give your blood to the soil was to speak directly to the Earth**.
 
-If you're exploring menstrual rituals as part of a deeper fertility practice, my **[Fertility Magic Guide](https://wildwitchherbs.gumroad.com/l/fertility-magic)** walks you through a complete 4-month system of menstrual rites, herbal tea blends, moon-cycle workings, folk charms, and traditional fertility customs designed to be followed throughout the cycle. 
 
 ## Blood, Vineyards and Fruit Trees: Menstrual Offerings in Folk Tradition
 
@@ -85,10 +84,6 @@ It’s also scientifically sound: **menstrual blood is rich in nitrogen, phospho
 
 Some witches feed their roses or mugwort with it. What once was taboo now becomes **communion.**
 
-For a deeper look at plants historically used for fertility and growth, see **[Top Fertility Herbs in Witchcraft](/top-fertility-herbs-witchcraft/)**.
-
-Or explore traditionally used **[Herbs to Attract the Right Partner](/love-magic-herbs-to-attract-the-right-partner/)** if you are looking for one. 
-
 ---
 
 ## A Simple Menstrual Earth Ritual
@@ -108,7 +103,7 @@ By blood, I call my power home.”*
 
 For a step-by-step guide on returning menstrual blood to the Earth in hope of conception, see **[Menstrual Blood Magic for Fertility](/fertility-rituals-menstrual-magic/)**. It also explains how to sync the ritual with the **White Moon and Red Moon cycles**.
 
-Learn how aligning your offerings with lunar cycles enhances their energy here: **[Full Moon Rituals and Sacred Herbs](/full-moon-rituals/)**.
+If you're exploring menstrual rituals as part of a deeper fertility practice, my **[Fertility Magic Guide](/fertility-magic-4-month-folk-system/)** walks you through a complete 4-month system of menstrual rites, herbal tea blends, moon-cycle workings, folk charms, and traditional fertility customs designed to be followed throughout the cycle. 
 
 ---
 
@@ -144,6 +139,10 @@ And when you return your blood to the earth, **so will you.**
 ---
 
 Check out other **[Folk Fertility Rituals](/folk-fertility-rituals/)** to create new beginnings, new ideas, and possibly new life. 
+
+For a deeper look at plants historically used for fertility and growth, see **[Top Fertility Herbs in Witchcraft](/top-fertility-herbs-witchcraft/)**.
+
+Or explore traditionally used **[Herbs to Attract the Right Partner](/love-magic-herbs-to-attract-the-right-partner/)** if you are looking for one. 
 
 *May your roots grow deep, and your womb magic return to its rightful throne.*
 
