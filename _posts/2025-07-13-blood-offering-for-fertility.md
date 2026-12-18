@@ -37,11 +37,11 @@ faq:
 
 ---
 
-Fertility magic is one of the oldest forms of witchcraft, pulsing with ancestral memory and **the wild rhythm of the Earth herself**. 
+**Could a few drops of menstrual blood be an offering to the Earth?** 
 
-Long before modern medicine or pharmaceutical interventions, women turned to herbs, moon cycles, and blood rites to encourage conception, honor the womb, and commune with the spirit of life itself.
+Across Slavic folk traditions, women's blood carried a complicated symbolism, tied to fertility, the mysteries of womanhood and powerful beliefs about what blood could do. 
 
-One of the most potent, sacred rituals in this tradition is the act of **offering menstrual blood to the Earth**, a practice observed in cultures across the globe, from ancient Slavs to indigenous tribes and modern-day witches reclaiming body sovereignty.
+Today, menstrual blood is finding its way back into modern ritual practice, often through moon water and Earth offerings. 
 
 ---
 
