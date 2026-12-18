@@ -37,7 +37,7 @@ faq:
 
 ---
 
-Could a few drops of menstrual blood be an offering to the Earth?
+Could a few drops of period blood be an offering to the Earth?
 
 Across Slavic folk traditions, women's blood carried a **complicated symbolism**, tied to fertility, the mysteries of womanhood and **powerful beliefs** about what blood could do. 
 
