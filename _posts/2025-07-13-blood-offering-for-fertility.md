@@ -168,7 +168,6 @@ No need to wait.
 
 If your cycle doesn’t align with the New Moon or if you no longer bleed, you can still perform the ritual meaningfully by:
 
-- **Collecting your blood** during your cycle and storing it until the New Moon (see instructions below)
 - **Using symbolic offerings** like red wine, beet juice
 - **Performing an energetic ritual** through visualization, prayer, or song
 - Honoring your **energetic womb space**, even if it no longer bleeds
