@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Menstrual Blood Magic - Fertility Ritual"
+title: "Menstrual Blood Magic: Moon Water Ritual"
 permalink: /fertility-rituals-menstrual-magic/
 description: "Learn sacred fertility rituals using menstrual blood, White and Red Moon cycles, and Earth offerings. A step-by-step guide for modern witches."
 excerpt: "Discover sacred fertility rituals rooted in folk magic, moon cycles, and menstrual blood offerings. Learn the difference between the White and Red Moon cycles and how to perform powerful Earth-based womb rituals."
@@ -90,13 +90,13 @@ Women on the Red Moon path may use their bleeding time for **shadow work, magica
 
 ### The Ritual
 
-- **Prepare The Moon Water.**
+- **Prepare The Moon Water**
 
 At dusk, fill your bowl with clean water and place it where the Moon can be reflected upon its surface. The Moon does not have to be full.
 
 Leave it for a bit there: let the bowl become a meeting place between the sky and the Earth.
 
--  **Call Upon The Earth And Your Ancestors.**
+-  **Call Upon The Earth And Your Ancestors**
   
 When your are ready to do the spell, find a quiet space outdoors and settle down. Breathe deeply and place both hands around the bowl. You may speak the names of your ancestors or simply address the Earth.
 
@@ -107,7 +107,7 @@ Say:
 *As the Earth receives the rain,*
 *let the Earth remember life.*
 
-- **Give The Water Your Offering.**
+- **Give The Water Your Offering**
 
 If you are menstruating, add a few drops of fresh menstrual blood to the water.
 
@@ -115,7 +115,7 @@ If you are not bleeding, use a few drops of a symbolic substitute.
 
 Watch the red colour unfold through the water.
 
-- **Speak The Offering.**
+- **Speak The Offering**
 
 Hold the bowl in both hands and speak slowly:
 
@@ -133,7 +133,7 @@ Hold the bowl in both hands and speak slowly:
 *From the Earth, through the body,*
 *and back to the Earth.”*
 
-- **Offer The Water To The Earth.**
+- **Offer The Water To The Earth**
 
 Take the bowl to the base of a tree, plant or a patch of garden soil. Pour the offering gently onto the ground.
 
@@ -141,7 +141,7 @@ As you do, place your free hand against the soil and imagine the offering return
 
 **You aren't asking the Earth** to give you something in exchange. You are acknowledging **your place within the same living cycle.**
 
-- **Close The Ritual.**
+- **Close The Ritual**
 
 Take three slow breaths. Leave the place quietly, without looking back for a sign or expecting an immediate result.
 
