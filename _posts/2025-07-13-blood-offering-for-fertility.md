@@ -90,15 +90,14 @@ Women on the Red Moon path may use their bleeding time for **shadow work, magica
 
 ### The Ritual
 
-- **Prepare the moon water.**
+1. **Prepare the moon water.**
 
    At dusk, fill your bowl with clean water and place it where the Moon can be reflected upon its surface. The Moon does not have to be full.
 
    Leave it for a bit there: let the bowl become a meeting place between the sky and the Earth.
 
-- **Call upon the Earth and your ancestors.**
-
-   When your are ready to do the spell, find a quiet space outdoors and settle down. Breathe deeply and place both hands around the bowl. You may speak the names of your ancestors or simply address the Earth.
+2. **Call upon the Earth and your ancestors.**
+When your are ready to do the spell, find a quiet space outdoors and settle down. Breathe deeply and place both hands around the bowl. You may speak the names of your ancestors or simply address the Earth.
 
    Say:
 
