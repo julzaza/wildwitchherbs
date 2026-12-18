@@ -63,9 +63,9 @@ These were not simply gestures of reverence towards the earth. They were **pract
 
 Miroslava Malešević writes that, in the Serbian village traditions she studied, **a girl was forbidden to enter the garden while menstruating**. If she worked among the plants, fruit and vegetables, they were believed liable to be affected by plamenjača, a plant disease associated with dark red spots on leaves. The appearance of those spots could be taken as **evidence that someone had broken the taboo**.
 
-A very different but equally revealing belief appears in ancient Roman writing. In *Natural History*, Pliny the Elder (first century AD) describes **menstrual blood as harmful to grape must, seeds, grafts, garden plants and fruit**. In Book XXVIII, he records a different belief: **menstruating women walking through wheat fields were thought to drive away caterpillars, worms and beetles**. He attributes that practice to reports from Cappadocia and other places. 
+A very different but equally revealing belief appears in ancient Roman writing. In *Natural History*, Pliny the Elder (first century AD) describes **menstrual blood as harmful to grape must, seeds, grafts, garden plants and fruit**. Yet in Book XXVIII, he also described a belief that a menstruating woman walking through a wheat field could drive away caterpillars, worms and beetles. He attributed this practice to reports from Cappadocia and elsewhere.
 
-The contrast is striking: the same bodily process could be associated with fertility and the continuation of family life, yet also **feared as a force capable of disrupting the natural world**.
+These were beliefs recorded by an ancient author, not evidence of the effects of menstruation on crops. But they reveal how contradictory menstrual symbolism could be: the same bodily state was **associated with both agricultural harm and protection**.
 
 Perhaps this is the more complicated history of menstrual blood: not simply sacred, not simply impure, but a substance to which people attributed extraordinary power over the boundaries between women, fertility, the land and the living world.
 
