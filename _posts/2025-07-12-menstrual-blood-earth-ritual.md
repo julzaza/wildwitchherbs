@@ -53,17 +53,21 @@ In the old ways, it was said that **to give your blood to the soil was to speak 
 
 If you're exploring menstrual rituals as part of a deeper fertility practice, my **[Fertility Magic Guide](https://wildwitchherbs.gumroad.com/l/fertility-magic)** walks you through a complete 4-month system of menstrual rites, herbal tea blends, moon-cycle workings, folk charms, and traditional fertility customs designed to be followed throughout the cycle. 
 
-### A Ritual Older Than Religion
+## Blood, Vineyards and Fruit Trees: Menstrual Offerings in Folk Tradition
 
-Among **pre-Christian Slavs**, the act of returning menstrual blood to the ground was both **an offering and a bond**. A woman might squat in a garden’s corner, whispering her hopes for children, a good harvest, or healing. Her blood, rich with iron and intent, would soak into the roots. **No need for words, the soil understood.**
+In western Serbia, menstrual blood was not always something to discard without ceremony. Ethnographic research recorded by anthropologist Miroslava Malešević describes puberty rites in which a girl's first menstrual blood became part of **rituals concerned with fertility and her future as a mother**.
 
-In **Irish and Scottish folk belief**, a woman bleeding in sync with the moon was said to possess "silver sight", **a second sight**. Her blood, when placed at the base of sacred trees or stone circles, was believed to **call forth ancestors or fae**.
+In some villages, after washing her blood-stained clothes, a girl poured the water beneath a grafted tree or a pear tree. The ritual included gestures intended to **influence how many children she would bear, and whether they would be boys or girls**. In other villages, she marked every second vine with menstrual blood, hoping to shorten the duration of her periods.
 
-Some **Balkan mountain villages** held quiet traditions where women would anoint the edges of fields with blood-stained linen. It is **a charm to awaken the Earth’s fertility** before planting seeds.
+These were not simply gestures of reverence towards the earth. They were **practical acts of folk magic**, concerned with fertility, the body and a girl's place in the community.
 
-In parts of **West Africa**, menstrual blood was mixed with red clay to mark shrines and fertility symbols, connecting womb and world in visible prayer.
+Miroslava Malešević writes that, in the Serbian village traditions she studied, a girl was forbidden to enter the garden while menstruating. If she worked among the plants, fruit and vegetables, they were believed liable to be affected by plamenjača, a plant disease associated with dark red spots on leaves. The appearance of those spots could be taken as evidence that someone had broken the taboo.
 
-*“A bleeding woman feeds both worlds—this one and the one yet to come.”* — Old Croatian saying
+A very different but equally revealing belief appears in ancient Roman writing. In *Natural History*, Pliny the Elder (first century AD) describes menstrual blood as harmful to grape must, seeds, grafts, garden plants and fruit. In Book XXVIII, he records a different belief: menstruating women walking through wheat fields were thought to drive away caterpillars, worms and beetles. He attributes that practice to reports from Cappadocia and other places. 
+
+The contrast is striking: the same bodily process could be associated with fertility and the continuation of family life, yet also feared as a force capable of disrupting the natural world.
+
+Perhaps this is the more complicated history of menstrual blood: not simply sacred, not simply impure, but a substance to which people attributed extraordinary power over the boundaries between women, fertility, the land and the living world.
 
 ---
 
