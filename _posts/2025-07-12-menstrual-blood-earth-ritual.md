@@ -101,8 +101,6 @@ By blood, I call my power home.”*
 
 - Cover the offering gently with soil. Sit quietly and feel the exchange: **what leaves you also nourishes you.**
 
-For a step-by-step guide on returning menstrual blood to the Earth in hope of conception, see **[Menstrual Blood Magic for Fertility](/fertility-rituals-menstrual-magic/)**. It also explains how to sync the ritual with the **White Moon and Red Moon cycles**.
-
 If you're exploring menstrual rituals as part of a deeper fertility practice, my **[Fertility Magic Guide](/fertility-magic-4-month-folk-system/)** walks you through a complete 4-month system of menstrual rites, herbal tea blends, moon-cycle workings, folk charms, and traditional fertility customs designed to be followed throughout the cycle. 
 
 ---
