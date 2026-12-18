@@ -16,13 +16,12 @@ categories:
   - witchcraft-ritual
   - folklore-ancestral
 tags:
-  - menstrual magic
+  - menstrual blood magic
   - fertility rituals
-  - blood magic
+  - period blood magic
   - earth offerings
-  - folk witchcraft
+  - folk witchcraft menstruation
   - ancestral magic
-  - moon cycles
 
 faq:
   - question: "Is it safe to offer menstrual blood to the Earth?"
@@ -103,9 +102,9 @@ By blood, I call my power home.”*
 
 - Cover the offering gently with soil. Sit quietly and feel the exchange: **what leaves you also nourishes you.**
 
-For a step-by-step guide on returning menstrual blood to the Earth in sync with the **White Moon and Red Moon cycles**, see **[Menstrual Blood Magic for Fertility](/fertility-rituals-menstrual-magic/)**.
+For a step-by-step guide on returning menstrual blood to the Earth in hope of conception, see **[Menstrual Blood Magic for Fertility](/fertility-rituals-menstrual-magic/)**. It also explains how to sync the ritual with the **White Moon and Red Moon cycles**.
 
-Learn how aligning your offerings with lunar cycles enhances their energy in our guide on **[Full Moon Rituals and Sacred Herbs](/full-moon-rituals/)**.
+Learn how aligning your offerings with lunar cycles enhances their energy here: **[Full Moon Rituals and Sacred Herbs](/full-moon-rituals/)**.
 
 ---
 
