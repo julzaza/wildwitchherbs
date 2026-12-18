@@ -1,10 +1,10 @@
 ---
 layout: single
-title: "Blood and Soil: The Old Magic of Menstrual Offerings"
+title: "Period Blood: Folklore, Offerings & Rituals"
 permalink: /menstrual-blood-earth-ritual/
 author: Wild Witch Herbs
-excerpt: "Discover the ancient practice of offering menstrual blood to the Earth. Rooted in fertility rites, moon cycles, and folk traditions, this ritual honors the sacred bond between womb and soil."
-description: "A folklore and ritual guide to returning menstrual blood to the Earth for fertility, healing, protection, and ancestral connection. Learn traditional methods, chants, and safe practices."
+excerpt: "Explore the folklore of menstrual blood and the earth, from Serbian fertility customs to ancient beliefs about the power of menstruation over growing things."
+description: "A closer look at menstrual blood in earth-related folklore, including Serbian puberty rites, agricultural taboos and a contemporary ritual of symbolic return."
 
 image_mobile: /assets/images/heroes/menstrual-blood-earth-ritual/800x1000px-top-view-teapot-with-cup-leaves.jpg
 image_desktop_1280: /assets/images/heroes/menstrual-blood-earth-ritual/1280x400px-top-view-teapot-with-cup-leaves.jpg
