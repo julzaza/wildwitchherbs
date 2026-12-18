@@ -185,11 +185,7 @@ Whether your desire is for a child, a creative harvest, or deeper spiritual conn
 
 Let the Earth receive what you no longer need. Let her feed you in return.
 
-Discover other **[Folk Fertility Rituals](/folk-fertility-rituals/)** witches practice. These are not just for conception, but for new ideas, new beginnings and creations. 
-
-Deepen your lunar magic with **[Full Moon Rituals with Sacred Herbs](/full-moon-rituals/)**, aligning your offerings with the moon’s energy.
-
-Learn a full step-by-step guide for returning menstrual blood to the Earth in **[Blood and Soil: The Old Magic of Menstrual Offerings](/menstrual-blood-earth-ritual/)**.
+If you’re hoping to conceive and feel drawn to the older traditions of fertility magic, my **[4-Month Fertility Magic Guide](/fertility-magic-4-month-folk-system/)** explores how women once turned to herbs, rituals, offerings and ancestral wisdom to honour fertility and invite new life.
 
 ---
 
@@ -220,3 +216,11 @@ A: No. You can prepare moon water during any lunar phase. A New Moon can be chos
 A: If you have used fresh menstrual blood, you can pour a small amount onto ordinary, non-edible garden soil in a private location, away from waterways, edible plants and animals. Do not drink it, store it for future use or apply it to your skin. If you used a symbolic substitute, you can dispose of it according to the ingredients used.
 
 ---
+
+## Related Readings:
+
+Discover other **[Folk Fertility Rituals](/folk-fertility-rituals/)** witches practice. These are not just for conception, but for new ideas, new beginnings and creations. 
+
+Deepen your lunar magic with **[Full Moon Rituals with Sacred Herbs](/full-moon-rituals/)**, aligning your offerings with the moon’s energy.
+
+Learn a full step-by-step guide for returning menstrual blood to the Earth in **[Blood and Soil: The Old Magic of Menstrual Offerings](/menstrual-blood-earth-ritual/)**.
