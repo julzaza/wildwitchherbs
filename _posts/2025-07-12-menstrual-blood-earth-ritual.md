@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Period Blood: Folklore, Offerings & Rituals"
+title: "Period Blood Earth Offering"
 permalink: /menstrual-blood-earth-ritual/
 author: Wild Witch Herbs
 excerpt: "Explore the folklore of menstrual blood and the earth, from Serbian fertility customs to ancient beliefs about the power of menstruation over growing things."
@@ -17,9 +17,10 @@ categories:
   - folklore-ancestral
 tags:
   - menstrual blood magic
-  - fertility rituals
-  - period blood magic
-  - earth offerings
+  - earth offering
+  - period blood offering to the earth
+  - connection to Mother Earth
+  - menstrual earth offering
   - folk witchcraft menstruation
   - ancestral magic
 
@@ -117,9 +118,9 @@ If you're exploring menstrual rituals as part of a deeper fertility practice, my
 
 ---
 
-## The Expanded Fertility Magic Guide is Finally Here!
+## The Expanded Fertility Magic Guide
 
-A **92-page fertility magic system** rooted in traditional herbal lore, womb wisdom, menstrual rites, moon cycles, ancestral customs, and old Slavic folk practices is now available.
+A **92-page fertility magic system** rooted in old Slavic folk practices is now available.
 
 Rather than offering a random collection of spells and rituals, this guide follows a **structured 4-month program** designed to help you work with your body's natural rhythms. 
 
