@@ -10,6 +10,9 @@ image_mobile: /assets/images/heroes/menstrual-blood-earth-ritual/800x1000px-Lach
 image_desktop_1280: /assets/images/heroes/menstrual-blood-earth-ritual/1280x400px-Lachy-Sądeckie-shawl.webp
 image_alt: "top view red flower embroidery on white background"
 teaser: /assets/images/heroes/menstrual-blood-earth-ritual/800x1000px-Lachy-Sądeckie-shawl.webp
+header:
+  overlay_color: "#000000"
+  overlay_filter: 0.2
 featured: true
 
 categories:
