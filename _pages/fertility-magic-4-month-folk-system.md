@@ -7,7 +7,7 @@ description: "Explore European, Balkan and Slavic-inspired fertility folklore, t
 
 image_mobile: /assets/images/heroes/fertility-magic-4-month-folk-system-page/800x1000px-red-floral-embroidery-linen.webp
 image_desktop_1280: /assets/images/heroes/fertility-magic-4-month-folk-system-page/1280x400px-ukrainian-embroidery-red-thread-on-linen-birds-florals.webp
-image_alt: "hands covered in soil next to a small plant"
+image_alt: "red floral embroidery, red thread on hemp fabric"
 
 faq:
   - question: "What is included in the Fertility Magic guide?"
