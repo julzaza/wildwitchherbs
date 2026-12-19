@@ -4,128 +4,401 @@ title: Shop
 permalink: /shop/
 ---
 
-<div class="shop-container" style="max-width:800px;margin:0 auto;padding:2rem 1.5rem;text-align:center;">
+<style>
+.shop-page {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+  color: #29291f;
+  font-family: Georgia, serif;
+}
 
-  <h1 style="font-size:2rem;margin-bottom:1rem;font-family:Georgia,serif;font-weight:400;letter-spacing:0.05em;text-transform:uppercase;">Shop Wild Herbs</h1>
-  
-  <p style="font-size:1.1rem;color:#555;margin-bottom:2.5rem;font-style:italic;">
-    Practical guides rooted in folk herbalism and ancestral tradition.<br>
-    No fluff. Written to be used.
-  </p>
+.shop-intro {
+  text-align: center;
+  padding: 2rem 0 3rem;
+}
 
-  <div class="shop-notice" style="background:#f8f6f2;padding:1.5rem;margin-bottom:3rem;">
-    <p style="margin:0;color:#444;">
-      <strong>Digital Guides:</strong> PDF format · Instant download · Yours to keep
+.shop-intro h1 {
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.shop-intro p {
+  color: #68675e;
+  font-size: 1.05rem;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.shop-format {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: .65rem 1.1rem;
+  background: #eeece4;
+  color: #56564b;
+  font-family: Arial, sans-serif;
+  font-size: .78rem;
+  letter-spacing: .06em;
+}
+
+.shop-section-label {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  font-size: .72rem;
+  color: #777366;
+  margin: 0 0 1.5rem;
+}
+
+.shop-card {
+  background: #faf9f5;
+  border: 1px solid #e7e2d8;
+  margin-bottom: 2rem;
+  overflow: hidden;
+  transition: box-shadow .25s ease, transform .25s ease;
+}
+
+.shop-card:hover {
+  box-shadow: 0 8px 25px rgba(45, 45, 30, .09);
+  transform: translateY(-2px);
+}
+
+.shop-card a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.shop-card a:hover {
+  color: inherit;
+}
+
+.shop-image {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 16 / 7;
+  background: #e9e5da;
+}
+
+.shop-featured .shop-image {
+  aspect-ratio: 16 / 6;
+}
+
+.shop-card-content {
+  padding: 1.7rem 2rem 2rem;
+}
+
+.shop-number {
+  font-family: Arial, sans-serif;
+  font-size: .7rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: #817b6c;
+  margin-bottom: .7rem;
+}
+
+.shop-card h2 {
+  font-size: 1.65rem;
+  font-weight: 400;
+  line-height: 1.35;
+  margin: 0 0 .35rem;
+  color: #30352b;
+}
+
+.shop-subtitle {
+  font-size: .96rem;
+  font-style: italic;
+  color: #777266;
+  margin-bottom: 1rem;
+}
+
+.shop-description {
+  font-size: .98rem;
+  line-height: 1.8;
+  color: #56554d;
+  max-width: 760px;
+}
+
+.shop-details {
+  font-family: Arial, sans-serif;
+  font-size: .8rem;
+  color: #777266;
+  margin: 1.2rem 0;
+  letter-spacing: .02em;
+}
+
+.shop-button {
+  display: inline-block;
+  background: #354435;
+  color: #fff !important;
+  padding: .85rem 1.5rem;
+  font-family: Arial, sans-serif;
+  font-size: .78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  transition: background .2s ease;
+}
+
+.shop-button:hover {
+  background: #52644e;
+  color: #fff !important;
+}
+
+.shop-featured .shop-card-content {
+  padding: 2rem 2.5rem 2.3rem;
+}
+
+.shop-secondary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.shop-secondary .shop-card {
+  margin-bottom: 0;
+}
+
+.shop-secondary .shop-image {
+  aspect-ratio: 5 / 3;
+}
+
+.shop-secondary .shop-card-content {
+  padding: 1.4rem 1.5rem 1.8rem;
+}
+
+.shop-secondary .shop-card h2 {
+  font-size: 1.3rem;
+}
+
+.shop-secondary .shop-description {
+  font-size: .91rem;
+}
+
+.shop-footer {
+  text-align: center;
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e3ded4;
+  color: #777266;
+  font-size: .95rem;
+  line-height: 1.8;
+}
+
+.shop-footer a {
+  color: #455b43;
+}
+
+@media (max-width: 650px) {
+  .shop-page {
+    padding: 1rem 1rem 3rem;
+  }
+
+  .shop-intro {
+    padding: 1.5rem 0 2rem;
+  }
+
+  .shop-intro h1 {
+    font-size: 1.65rem;
+  }
+
+  .shop-featured .shop-image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .shop-card-content,
+  .shop-featured .shop-card-content {
+    padding: 1.4rem 1.25rem 1.7rem;
+  }
+
+  .shop-card h2 {
+    font-size: 1.4rem;
+  }
+
+  .shop-secondary {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .shop-secondary .shop-image {
+    aspect-ratio: 16 / 9;
+  }
+}
+</style>
+
+<div class="shop-page">
+
+  <header class="shop-intro">
+    <h1>The Guide Collection</h1>
+
+    <p>
+      Old knowledge. Practical workings.<br>
+      Written for those who need to remember.
     </p>
-  </div>
 
-<!-- Digital Product 1 -->
-<div id="protective-herbal-home-rituals-guide" class="product" style="margin-bottom:4rem;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
-
-  <h2 style="font-size:1.3rem;color:#1a1a1a;margin-bottom:0.25rem;">
-    Protective Herbal Home Rituals Guide
-  </h2>
-  <p style="color:#666;font-size:0.95rem;margin-bottom:1rem;margin-top:0.5;">
-    Folk-Based Ritual Workings · Structured by Situation
-  </p>
-<p style="color:#555;line-height:1.8;margin-bottom:1.5rem;">
-  Most protection fails not because the herbs are wrong, but because 
-  the method doesn't match the situation.<br><br>
-  This guide fixes that.
-</p>
-    <strong>Inside:</strong><br><br>
-
-    ✦ <strong>Securing the Entry</strong> — threshold protections for doors, crossings, and points of entry (knot work, boundary marks, dust lines, iron and thorn workings)<br><br>
-
-    ✦ <strong>Clearing What Has Settled</strong> — when something is already present or affecting the space (smoke rites, sweeping methods, bitter washes)<br><br>
-
-    ✦ <strong>Holding the Boundary</strong> — preventing return once something has been removed (burial workings, guard jars, multi-night watch rites)<br><br>
-
-    ✦ <strong>Living Protection</strong> — plant-based, ongoing protection at the threshold (planted seals, passive reinforcements, working with living boundaries)<br><br>
-  </p>
-
-  <div style="margin-top:2rem;text-align:center;">
-    <a href="https://wildwitchherbs.gumroad.com/l/witchy-protective-herbs-for-the-home"
-       target="_blank"
-       style="display:inline-block;background-color:#2f3e2f;color:#ffffff !important;padding:0.85rem 1.8rem;text-decoration:none;font-weight:600;text-transform:uppercase;letter-spacing:0.05em;font-size:0.9rem;border-radius:3px;">
-      Get the Complete Home Protection System → $12
-    </a>
-  </div>
-</div>
-
-<hr style="border:none;border-top:1px solid #e0dbd4;max-width:600px;margin:0 auto 4rem;">
-
-<!-- Digital Product 2 -->
-<div id="anxiety-tea-blend-guide" class="product" style="margin-bottom:4rem;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
-
-  <h2 style="font-size:1.3rem;color:#1a1a1a;margin-bottom:0.25rem;">
-    Herbal Remedies for Anxiety – Tea Blend Guide
-  </h2>
-  <p style="color:#666;font-size:0.95rem;margin-bottom:1rem;margin-top:0.5;">
-    Structured Blends · Practical Use
-  </p>
-
-  <p style="color:#444;line-height:1.7;">
-    A set of 6 blends, each designed for a specific state, so you are not guessing when anxiety is already present.<br><br>
-
-    <strong>Inside:</strong><br><br>
-
-    ✦ <strong>Targeted Tea Blends</strong> — each built for a distinct kind of anxiety (night restlessness, physical tension, sudden overwhelm, emotional heaviness, daytime anxiety)<br><br>
-
-    ✦ <strong>Exact Preparation</strong> — clear amounts, steeping method, and timing (what to use, how to prepare it, when to drink it)<br><br>
-
-    ✦ <strong>Situational Use</strong> — which blend to reach for, and when (day vs night, acute vs ongoing states)<br><br>
-
-    ✦ <strong>Longer Support</strong> — a slower infusion for rebuilding the nervous system over time<br><br>
-
-    Each blend is simple, repeatable, and designed to do one job well. You learn which one matches your state and return to it when it matters.
-  </p>
-
-  <div style="margin-top:2rem;text-align:center;">
-    <a href="https://wildwitchherbs.gumroad.com/l/herbal-remedies-for-anxiety"
-       target="_blank"
-       style="display:inline-block;background-color:#2f3e2f;color:#ffffff !important;padding:0.85rem 1.8rem;text-decoration:none;font-weight:600;text-transform:uppercase;letter-spacing:0.05em;font-size:0.9rem;border-radius:3px;">
-      Stop Guessing. Get the Anxiety Tea Blend Guide → $10
-    </a>
-  </div>
-</div>
-  
-
-  <hr style="border:none;border-top:1px solid #e0dbd4;max-width:600px;margin:0 auto 4rem;">
-
-
-  <div class="shop-notice" style="background:#f8f6f2;padding:1.5rem;margin-bottom:3rem;">
-  <p style="margin:0;color:#444;">
-    <strong>Wildcrafted Seeds</strong><br>
-    These items are currently available by <strong>email order only</strong>. Shipping is calculated based on location.
-  </p>
-</div>
-
-  <!-- Product 1 -->
-<div id="artemisia-annua-seeds" class="product" style="margin-bottom:3.5rem;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
-    <h2 style="font-size:1.3rem;color:#1a1a1a;margin-bottom:0.5rem;">Artemisia Annua Seeds – $5</h2>
-    
-    <div style="margin-bottom:1rem;">
-  
-      <p style="margin:0.5rem 0 0 0;font-size:0.9rem;color:#666;">
-        email us at: <strong>hello@wildwitchherbs.com</strong>
-      </p>
+    <div class="shop-format">
+      DIGITAL GUIDES &nbsp; · &nbsp; PDF FORMAT &nbsp; · &nbsp; INSTANT DOWNLOAD
     </div>
-    
-    <p style="color:#444;line-height:1.7;margin-top:1rem;">
-      These are not ordinary seeds.<br><br>
-      They are descendants of wild, sun-drenched plants grown in the mineral-rich soils of the southern Balkans, where Artemisia thrives like nowhere else.<br><br>
-      They have not been bred for mass production. These seeds carry an ancient resilience.<br><br>
-      <span style="color:#666;font-size:0.95rem;">~0.02 grams per packet<br>Enough for a small garden patch or several pots.</span>
-    </p>
+  </header>
+
+  <!-- FEATURED GUIDE -->
+
+  <p class="shop-section-label">The featured guide</p>
+
+  <article class="shop-card shop-featured">
+
+    <a href="/fertility-magic-4-month-folk-system/">
+      <!-- Replace with your actual fertility guide cover image -->
+      <img
+        class="shop-image"
+        src="/assets/images/shop-fertility.webp"
+        alt="Four-month Balkan and Slavic folk fertility guide">
+    </a>
+
+    <div class="shop-card-content">
+
+      <div class="shop-number">01 &nbsp; / &nbsp; Fertility & Folk Tradition</div>
+
+      <h2>Fertility Magic</h2>
+
+      <div class="shop-subtitle">
+        The 4-Month Folk Fertility System
+      </div>
+
+      <p class="shop-description">
+        A four-month journey through Balkan and Slavic fertility
+        traditions, herbal knowledge and ancestral ritual practice.
+
+        <br><br>
+
+        Not another collection of disconnected spells.
+        A structured guide bringing together traditional workings,
+        plant preparations, offerings and seasonal practices.
+      </p>
+
+      <div class="shop-details">
+        92 PAGES &nbsp; · &nbsp; DIGITAL GRIMOIRE &nbsp; · &nbsp; PDF
+      </div>
+
+      <a class="shop-button"
+         href="/fertility-magic-4-month-folk-system/">
+        Explore the Fertility Guide →
+      </a>
+
+    </div>
+  </article>
+
+
+  <!-- OTHER GUIDES -->
+
+  <p class="shop-section-label" style="margin-top:3.5rem;">
+    More from the collection
+  </p>
+
+  <div class="shop-secondary">
+
+    <!-- HOME PROTECTION -->
+
+    <article class="shop-card">
+
+      <a href="/home-protection-herbal-rituals-guide/">
+        <!-- Replace with actual protection guide image -->
+        <img
+          class="shop-image"
+          src="/assets/images/shop-home-protection.webp"
+          alt="Herbal home protection folk ritual guide">
+      </a>
+
+      <div class="shop-card-content">
+
+        <div class="shop-number">02 &nbsp; / &nbsp; Household Protection</div>
+
+        <h2>Herbal Home Protection</h2>
+
+        <div class="shop-subtitle">
+          Folk-Based Ritual Workings
+        </div>
+
+        <p class="shop-description">
+          Four practical approaches to protecting the home:
+          securing the entry, clearing what has settled,
+          holding the boundary and living protection.
+
+          A structured collection of traditional plant-based
+          and household workings.
+        </p>
+
+        <div class="shop-details">
+          DIGITAL GUIDE &nbsp; · &nbsp; PDF
+        </div>
+
+        <a class="shop-button"
+           href="/home-protection-herbal-rituals-guide/">
+          Explore the Guide →
+        </a>
+
+      </div>
+    </article>
+
+
+    <!-- ANXIETY -->
+
+    <article class="shop-card">
+
+      <a href="/herbal-remedies-for-anxiety-and-emotional-stability-guide/">
+        <!-- Replace with actual anxiety guide image -->
+        <img
+          class="shop-image"
+          src="/assets/images/shop-anxiety.webp"
+          alt="Herbal remedies for anxiety tea blend guide">
+      </a>
+
+      <div class="shop-card-content">
+
+        <div class="shop-number">03 &nbsp; / &nbsp; Herbal Preparations</div>
+
+        <h2>Herbal Remedies for Anxiety</h2>
+
+        <div class="shop-subtitle">
+          Six Targeted Tea Blends
+        </div>
+
+        <p class="shop-description">
+          Six carefully structured herbal blends for different
+          states of anxiety, with exact quantities, preparation
+          instructions and guidance on when to use each blend.
+        </p>
+
+        <div class="shop-details">
+          DIGITAL GUIDE &nbsp; · &nbsp; PDF
+        </div>
+
+        <a class="shop-button"
+           href="/herbal-remedies-for-anxiety-and-emotional-stability-guide/">
+          Explore the Guide →
+        </a>
+
+      </div>
+    </article>
+
   </div>
 
-  
-  <div style="margin-top:4rem;padding-top:2rem;border-top:1px solid #ddd;text-align:center;">
-    <p style="color:#555;">
-      Questions or collaborations? <a href="mailto:hello@wildwitchherbs.com" 
-      style="color:#3d5c3d;">hello@wildwitchherbs.com</a>
+
+  <footer class="shop-footer">
+    <p>
+      Questions or collaborations?
+      <a href="mailto:hello@wildwitchherbs.com">
+        hello@wildwitchherbs.com
+      </a>
     </p>
-  </div>
+
+    <p>
+      Wild Witch Herbs · Old knowledge, still living.
+    </p>
+  </footer>
 
 </div>
