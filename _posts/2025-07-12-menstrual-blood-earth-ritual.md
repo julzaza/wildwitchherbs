@@ -86,22 +86,26 @@ Some witches feed their roses or mugwort with it. What once was taboo now become
 
 ---
 
-## A Simple Menstrual Earth Ritual
+## A Simple Menstrual Earth Offering
 
-Perform this during the **New Moon** or the first day of your period.
+Sometimes an offering needs no elaborate ceremony. If you choose to return a little of your menstrual blood to the earth, you can do so simply, without tools or elaborate preparations.
 
-### Steps:
-- **Approach the soil with intention.** Take three deep breaths and feel your feet root into the Earth.
-- Pour from a cup or just squat and release a few drops of blood into the soil. You may speak this charm aloud or silently:
+Find a private place with suitable soil. Squat close to the ground and allow a few drops to fall onto the earth. Or collect a little beforehand in a clean container and pour it onto the soil.
 
-*“Blood of my body, gift of my womb,  
+Take a moment to consider what this gesture means to you: gratitude, release, renewal, or simply a recognition of your connection with the natural world.
+
+You may speak these words, or remain silent:
+
+*Blood of my body, gift of my womb,  
 To Earth I return, to life I attune.  
 Seed and spirit, root and bone,  
-By blood, I call my power home.”*
+By blood, I call my power home.*
 
-- Cover the offering gently with soil. Sit quietly and feel the exchange: **what leaves you also nourishes you.**
+Let the moment be simple. No particular moon phase, elaborate offering or spoken charm is required.
 
-If you're exploring menstrual rituals as part of a deeper fertility practice, my **[Fertility Magic Guide](/fertility-magic-4-month-folk-system/)** walks you through a complete 4-month system of menstrual rites, herbal tea blends, moon-cycle workings, folk charms, and traditional fertility customs designed to be followed throughout the cycle. 
+Cover the offering gently with soil. Sit quietly and feel the exchange: **what leaves you also nourishes you.**
+
+If you're exploring menstrual rituals as part of a deeper fertility practice, my **[Fertility Magic Guide](/fertility-magic-4-month-folk-system/)** walks you through a complete 4-month system of menstrual rites, herbal tea blends, moon-cycle workings, folk charms, and traditional fertility custom.
 
 ---
 
