@@ -6,10 +6,10 @@ author: Wild Witch Herbs
 excerpt: "Explore the folklore of menstrual blood and the earth, from Serbian fertility customs to ancient beliefs about the power of menstruation over growing things."
 description: "A closer look at menstrual blood in earth-related folklore, including Serbian puberty rites, agricultural taboos and a contemporary ritual of symbolic return."
 
-image_mobile: /assets/images/heroes/menstrual-blood-earth-ritual/800x1000px-Lachy-Sądeckie-shawl.webp
-image_desktop_1280: /assets/images/heroes/menstrual-blood-earth-ritual/1280x400px-Lachy-Sądeckie-shawl.webp
+image_mobile: /assets/images/heroes/menstrual-blood-earth-ritual/800x1000px-Lachy-Sądeckie-shawl(1).webp
+image_desktop_1280: /assets/images/heroes/menstrual-blood-earth-ritual/1280x400px-Lachy-Sądeckie-shawl(1).webp
 image_alt: "top view red flower embroidery on white background"
-teaser: /assets/images/heroes/menstrual-blood-earth-ritual/800x1000px-Lachy-Sądeckie-shawl.webp
+teaser: /assets/images/heroes/menstrual-blood-earth-ritual/800x1000px-Lachy-Sądeckie-shawl(1).webp
 image_overlay: 0.2
 featured: true
 
