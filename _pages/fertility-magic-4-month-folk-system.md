@@ -53,8 +53,9 @@ I created this guide to bring these traditions together into one carefully struc
 
 <p>
 
-  <a href="https://wildwitchherbs.gumroad.com/l/fertility-magic" class="shop-button">
-  Buy The Full Guide →
+<a href="https://wildwitchherbs.gumroad.com/l/fertility-magic"
+   style="display:inline-block; background:#354435; color:#fff; padding:.85rem 1.5rem; font-family:Arial,sans-serif; font-size:.78rem; font-weight:600; text-transform:uppercase; letter-spacing:.07em; text-decoration:none;">
+  GET THE FULL GUIDE →
 </a>
 
 </p>
