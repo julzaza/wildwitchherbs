@@ -52,10 +52,11 @@ I created this guide to bring these traditions together into one carefully struc
 **92 pages. Seven parts. One complete 4-month folk system.**
 
 <p>
-  <a href="https://wildwitchherbs.gumroad.com/l/fertility-magic"
-     style="display: inline-block; padding: 12px 24px; background: #eae5d9; color: #394b3c; border: 1px solid #b9b09e; border-radius: 2px; text-decoration: none; font-family: Georgia, serif; font-size: 16px;">
-    → Explore The Full Guide
-  </a>
+
+  <a href="https://wildwitchherbs.gumroad.com/l/fertility-magic" class="shop-button">
+  Buy The Full Guide →
+</a>
+
 </p>
 
 *Digital PDF · Instant access after purchase*
@@ -305,10 +306,11 @@ Or perhaps you're simply drawn to the old relationship between women, plants, bl
 Whatever first brought you here, this guide offers a complete collection to explore at your own pace.
 
 <p>
-  <a href="https://wildwitchherbs.gumroad.com/l/fertility-magic"
-     style="display: inline-block; padding: 12px 24px; background: #eae5d9; color: #394b3c; border: 1px solid #b9b09e; border-radius: 2px; text-decoration: none; font-family: Georgia, serif; font-size: 16px;">
-    → Get Your Copy of Fertility Magic  
-  </a>
+
+
+  <a href="https://wildwitchherbs.gumroad.com/l/fertility-magic" class="shop-button">
+  Get Your Copy →
+</a>
 </p>
 
 *Begin with the traditions. Follow the cycle. Carry the old knowledge forward.*
