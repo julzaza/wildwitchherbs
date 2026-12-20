@@ -5,7 +5,7 @@ permalink: /fertility-magic-4-month-folk-system/
 excerpt: "A 92-page folk fertility guide exploring European botanical traditions, ancestral rituals, menstrual offerings and a four-month cycle of Opening, Warming, Calling and Sustaining."
 description: "Explore European, Balkan and Slavic-inspired fertility folklore, traditional plant symbolism and practical rituals in this 92-page, four-month folk guide."
 
-image_mobile: /assets/images/heroes/fertility-magic-4-month-folk-system-page/800x1000px-red-floral-embroidery-linen.webp
+image_mobile: /assets/images/heroes/fertility-magic-4-month-folk-system-page/800x1000px-floral-cover.webp
 image_desktop_1280: /assets/images/heroes/fertility-magic-4-month-folk-system-page/4-month-fertility-guide-floral-cover.webp
 image_alt: "red floral embroidery, red thread on hemp fabric"
 
