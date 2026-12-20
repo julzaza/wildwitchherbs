@@ -1292,7 +1292,7 @@ faq:
     <details>
       <summary>How do I receive the guide after purchasing?</summary>
       <p>
-        The guide is a digital PDF delivered through Gumroad. Access is provided after purchase, so you can read it on a compatible device and keep it for personal reference.
+        The guide is a digital PDF delivered through Gumroad. Access is provided after purchase, so you can read it on a compatible device and keep it for personal reference. You can also print out the whole guide or just a few pages. 
       </p>
     </details>
 
