@@ -55,7 +55,7 @@ I created this guide to bring these traditions together into one carefully struc
 
 <a href="https://wildwitchherbs.gumroad.com/l/fertility-magic"
    style="display:inline-block; background:#354435; color:#fff; padding:.85rem 1.5rem; font-family:Arial,sans-serif; font-size:.78rem; font-weight:600; text-transform:uppercase; letter-spacing:.07em; text-decoration:none;">
-  GET THE FULL GUIDE →
+ → GET THE FULL GUIDE 
 </a>
 
 </p>
@@ -308,10 +308,11 @@ Whatever first brought you here, this guide offers a complete collection to expl
 
 <p>
 
-
-  <a href="https://wildwitchherbs.gumroad.com/l/fertility-magic" class="shop-button">
-  Get Your Copy →
+<a href="https://wildwitchherbs.gumroad.com/l/fertility-magic"
+   style="display:inline-block; background:#354435; color:#fff; padding:.85rem 1.5rem; font-family:Arial,sans-serif; font-size:.78rem; font-weight:600; text-transform:uppercase; letter-spacing:.07em; text-decoration:none;">
+ → GET YOUR COPY
 </a>
+
 </p>
 
 *Begin with the traditions. Follow the cycle. Carry the old knowledge forward.*
