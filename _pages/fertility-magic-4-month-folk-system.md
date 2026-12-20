@@ -49,7 +49,7 @@ Across European folk traditions, including those of the Balkans and Slavic lands
 
 I created this guide to bring these traditions together into one carefully structured collection: a four-month journey through the symbolism, herbal knowledge and ritual practices of folk fertility magic.
 
-**92 pages. Seven parts. One complete 4-month folk system.**
+**92 pages. One complete 4-month folk system. $19.95**
 
 <p>
 
