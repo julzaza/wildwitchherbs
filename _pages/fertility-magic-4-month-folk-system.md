@@ -229,18 +229,28 @@ faq:
 }
 
 .fertility-button {
-  display: inline-block;
-  align-self: flex-start;
-  background: var(--fertility-moss);
-  color: #fff !important;
-  padding: 1rem 1.7rem;
-  font-family: Arial, sans-serif;
-  font-size: .76rem;
-  font-weight: 700;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-  text-decoration: none !important;
-  transition: background .2s ease;
+   display: inline-block;
+   align-self: flex-start;
+   background: var(--fertility-moss);
+   color: #ffffff !important;
+   -webkit-text-fill-color: #ffffff !important;
+   padding: 1rem 1.7rem;
+   font-family: Arial, sans-serif;
+   font-size: .76rem;
+   font-weight: 700;
+   letter-spacing: .12em;
+   text-transform: uppercase;
+   text-decoration: none !important;
+   transition: background .2s ease;
+}
+
+.fertility-button:link,
+.fertility-button:visited,
+.fertility-button:hover,
+.fertility-button:focus,
+.fertility-button:active {
+   color: #ffffff !important;
+   -webkit-text-fill-color: #ffffff !important;
 }
 
 .fertility-button:hover,
