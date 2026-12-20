@@ -655,6 +655,43 @@ faq:
   }
 }
 
+ /* FOUR-MONTH GRID: MOBILE */
+
+@media (max-width: 700px) {
+  .fertility-cycle {
+    padding: 1.5rem 1rem;
+  }
+
+  .fertility-cycle-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+  }
+
+  .fertility-month {
+    min-width: 0;
+    padding: 1.2rem .85rem;
+    overflow-wrap: break-word;
+  }
+
+  .fertility-month h3 {
+    font-size: 1.15rem;
+  }
+
+  .fertility-month p {
+    font-size: .84rem;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 380px) {
+  .fertility-cycle-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fertility-month {
+    padding: 1.2rem;
+  }
+}
   
 </style>
 
