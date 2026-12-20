@@ -714,7 +714,7 @@ faq:
   </div>
 
   <div class="fertility-hero-copy">
-    <div class="fertility-eyebrow">Wild Witch Herbs · Digital Folk Guide</div>
+    <div class="fertility-eyebrow">· Printable Digital Folk Guide</div>
 
     <h1>Fertility Magic:<br>The 4-Month Folk System</h1>
 
