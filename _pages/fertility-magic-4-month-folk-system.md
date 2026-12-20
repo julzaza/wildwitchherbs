@@ -91,17 +91,29 @@ faq:
 }
 
 .fertility-hero-image {
-  min-height: 490px;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   overflow: hidden;
+  background: var(--fertility-parchment);
+}
+
+.fertility-hero-image picture {
+  display: block;
+  width: 100%;
 }
 
 .fertility-hero-image img {
   display: block;
   width: 100%;
-  height: 100%;
-  min-height: 490px;
-  object-fit: cover;
+  height: auto;
+  min-height: 0;
+  max-height: 650px;
+  object-fit: contain;
   object-position: center;
+}
 }
 
 .fertility-hero-copy {
