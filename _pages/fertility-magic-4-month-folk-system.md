@@ -138,6 +138,62 @@ faq:
   font-size: 1.65rem;
 }
 
+  /* Hide the original Jekyll page title, keep site navigation */
+.page__header {
+  display: none !important;
+}
+  /* Desktop hero alignment */
+.fertility-page,
+.fertility-page * {
+  box-sizing: border-box;
+}
+
+.fertility-hero {
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: stretch;
+}
+
+.fertility-hero-image {
+  min-width: 0;
+  width: 100%;
+}
+
+.fertility-hero-copy {
+  min-width: 0;
+  width: 100%;
+}
+
+.fertility-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+  /* Four-month grid overflow fix */
+.fertility-cycle-grid {
+  width: 100%;
+  max-width: 100%;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  overflow: hidden;
+}
+
+.fertility-month {
+  min-width: 0;
+  overflow-wrap: break-word;
+  padding: 1.3rem 1rem;
+}
+
+.fertility-month h3 {
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 850px) {
+  .fertility-cycle-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .fertility-meta {
   color: var(--fertility-muted);
   font-family: Arial, sans-serif;
