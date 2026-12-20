@@ -628,6 +628,34 @@ faq:
     scroll-behavior: auto;
   }
 }
+
+  /* DESKTOP: FULL-BLEED HERO IMAGE */
+
+@media (min-width: 701px) {
+  .fertility-hero-image {
+    width: 100vw;
+    max-width: 100vw;
+    position: relative;
+    left: 50%;
+    margin-left: -50vw;
+  }
+
+  .fertility-hero-image picture,
+  .fertility-hero-image img {
+    display: block;
+    width: 100%;
+    max-width: none;
+  }
+
+  .fertility-hero-image img {
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    object-fit: initial;
+  }
+}
+
+  
 </style>
 
 <div class="fertility-page">
