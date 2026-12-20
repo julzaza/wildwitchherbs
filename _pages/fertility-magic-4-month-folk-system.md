@@ -751,6 +751,166 @@ faq:
 
 </section>
 
+<!-- PREVIEW CAROUSEL -->
+
+<section class="fertility-preview-section">
+
+  <div class="fertility-preview-heading">
+    <div class="fertility-eyebrow">A look inside</div>
+    <h2>Explore the Guide</h2>
+    <p>
+      A closer look at the pages, illustrations, structure and practical material inside Fertility Magic.
+    </p>
+  </div>
+
+  <div class="fertility-carousel" id="fertility-carousel">
+
+    <div class="fertility-carousel-track" id="fertility-carousel-track">
+
+      <figure class="fertility-slide">
+        <a href="/assets/images/fertility-magic-4-month-system-preview-images/Fertility Magic.webp" target="_blank" rel="noopener">
+          <img
+            src="/assets/images/fertility-magic-4-month-system-preview-images/Fertility Magic.webp"
+            alt="Cover of Fertility Magic: The Four-Month Folk System"
+            loading="lazy">
+        </a>
+        <figcaption>The 92-page Fertility Magic guide.</figcaption>
+      </figure>
+
+      <figure class="fertility-slide">
+        <a href="/assets/images/fertility-magic-4-month-system-preview-images/Fertility Magic (1).webp" target="_blank" rel="noopener">
+          <img
+            src="/assets/images/fertility-magic-4-month-system-preview-images/Fertility Magic (1).webp"
+            alt="The four-month fertility cycle and its chapters"
+            loading="lazy">
+        </a>
+        <figcaption>Opening, Warming, Calling and Sustaining.</figcaption>
+      </figure>
+
+      <figure class="fertility-slide">
+        <a href="/assets/images/fertility-magic-4-month-system-preview-images/Fertility Magic (4).webp" target="_blank" rel="noopener">
+          <img
+            src="/assets/images/fertility-magic-4-month-system-preview-images/Fertility Magic (4).webp"
+            alt="Sample page from the folk fertility herbalism section"
+            loading="lazy">
+        </a>
+        <figcaption>Traditional plant knowledge and herbal preparations.</figcaption>
+      </figure>
+
+      <figure class="fertility-slide">
+        <a href="/assets/images/fertility-magic-4-month-system-preview-images/Fertility Magic (7).webp" target="_blank" rel="noopener">
+          <img
+            src="/assets/images/fertility-magic-4-month-system-preview-images/Fertility Magic (7).webp"
+            alt="A sample ritual instruction from the Rowan Petition"
+            loading="lazy">
+        </a>
+        <figcaption>A practical working from the ritual library.</figcaption>
+      </figure>
+
+    </div>
+
+    <div class="fertility-carousel-controls">
+      <button class="fertility-carousel-arrow" type="button" id="fertility-prev" aria-label="Previous preview">‹</button>
+
+      <div class="fertility-carousel-dots" id="fertility-carousel-dots">
+        <button class="fertility-carousel-dot" type="button" aria-label="Show preview 1" aria-current="true"></button>
+        <button class="fertility-carousel-dot" type="button" aria-label="Show preview 2" aria-current="false"></button>
+        <button class="fertility-carousel-dot" type="button" aria-label="Show preview 3" aria-current="false"></button>
+        <button class="fertility-carousel-dot" type="button" aria-label="Show preview 4" aria-current="false"></button>
+      </div>
+
+      <button class="fertility-carousel-arrow" type="button" id="fertility-next" aria-label="Next preview">›</button>
+    </div>
+
+    <p class="fertility-preview-note">
+      Swipe or use the arrows to explore. Select a page to view it larger.
+    </p>
+
+  </div>
+</section>
+
+<script>
+(function () {
+  var carousel = document.getElementById('fertility-carousel');
+  if (!carousel || carousel.dataset.initialized === 'true') return;
+  carousel.dataset.initialized = 'true';
+
+  var track = document.getElementById('fertility-carousel-track');
+  var slides = Array.from(track.querySelectorAll('.fertility-slide'));
+  var dots = Array.from(document.querySelectorAll('#fertility-carousel-dots button'));
+  var previous = document.getElementById('fertility-prev');
+  var next = document.getElementById('fertility-next');
+
+  if (!slides.length) return;
+
+  var current = 0;
+
+  function goTo(index) {
+    current = Math.max(0, Math.min(index, slides.length - 1));
+    slides[current].scrollIntoView({
+      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+      block: 'nearest',
+      inline: 'center'
+    });
+    update();
+  }
+
+  function update() {
+    dots.forEach(function (dot, index) {
+      dot.setAttribute('aria-current', index === current ? 'true' : 'false');
+    });
+    previous.disabled = current === 0;
+    next.disabled = current === slides.length - 1;
+    previous.style.opacity = current === 0 ? '.4' : '1';
+    next.style.opacity = current === slides.length - 1 ? '.4' : '1';
+  }
+
+  previous.addEventListener('click', function () {
+    goTo(current - 1);
+  });
+
+  next.addEventListener('click', function () {
+    goTo(current + 1);
+  });
+
+  dots.forEach(function (dot, index) {
+    dot.addEventListener('click', function () {
+      goTo(index);
+    });
+  });
+
+  var ticking = false;
+
+  track.addEventListener('scroll', function () {
+    if (ticking) return;
+    ticking = true;
+
+    window.requestAnimationFrame(function () {
+      var trackCenter = track.getBoundingClientRect().left + track.clientWidth / 2;
+      var closest = 0;
+      var distance = Infinity;
+
+      slides.forEach(function (slide, index) {
+        var rect = slide.getBoundingClientRect();
+        var center = rect.left + rect.width / 2;
+        var difference = Math.abs(trackCenter - center);
+
+        if (difference < distance) {
+          distance = difference;
+          closest = index;
+        }
+      });
+
+      current = closest;
+      update();
+      ticking = false;
+    });
+  });
+
+  update();
+})();
+</script>
+
 <!-- INTRODUCTION -->
 
 <section class="fertility-intro">
@@ -928,165 +1088,6 @@ faq:
   </div>
 </section>
 
-<!-- PREVIEW CAROUSEL -->
-
-<section class="fertility-preview-section">
-
-  <div class="fertility-preview-heading">
-    <div class="fertility-eyebrow">A look inside</div>
-    <h2>Explore the Guide</h2>
-    <p>
-      A closer look at the pages, illustrations, structure and practical material inside Fertility Magic.
-    </p>
-  </div>
-
-  <div class="fertility-carousel" id="fertility-carousel">
-
-    <div class="fertility-carousel-track" id="fertility-carousel-track">
-
-      <figure class="fertility-slide">
-        <a href="/assets/images/fertility-magic-4-month-system-preview-images/Fertility Magic.webp" target="_blank" rel="noopener">
-          <img
-            src="/assets/images/fertility-magic-4-month-system-preview-images/Fertility Magic.webp"
-            alt="Cover of Fertility Magic: The Four-Month Folk System"
-            loading="lazy">
-        </a>
-        <figcaption>The 92-page Fertility Magic guide.</figcaption>
-      </figure>
-
-      <figure class="fertility-slide">
-        <a href="/assets/images/fertility-magic-4-month-system-preview-images/Fertility Magic (1).webp" target="_blank" rel="noopener">
-          <img
-            src="/assets/images/fertility-magic-4-month-system-preview-images/Fertility Magic (1).webp"
-            alt="The four-month fertility cycle and its chapters"
-            loading="lazy">
-        </a>
-        <figcaption>Opening, Warming, Calling and Sustaining.</figcaption>
-      </figure>
-
-      <figure class="fertility-slide">
-        <a href="/assets/images/fertility-magic-4-month-system-preview-images/Fertility Magic (4).webp" target="_blank" rel="noopener">
-          <img
-            src="/assets/images/fertility-magic-4-month-system-preview-images/Fertility Magic (4).webp"
-            alt="Sample page from the folk fertility herbalism section"
-            loading="lazy">
-        </a>
-        <figcaption>Traditional plant knowledge and herbal preparations.</figcaption>
-      </figure>
-
-      <figure class="fertility-slide">
-        <a href="/assets/images/fertility-magic-4-month-system-preview-images/Fertility Magic (7).webp" target="_blank" rel="noopener">
-          <img
-            src="/assets/images/fertility-magic-4-month-system-preview-images/Fertility Magic (7).webp"
-            alt="A sample ritual instruction from the Rowan Petition"
-            loading="lazy">
-        </a>
-        <figcaption>A practical working from the ritual library.</figcaption>
-      </figure>
-
-    </div>
-
-    <div class="fertility-carousel-controls">
-      <button class="fertility-carousel-arrow" type="button" id="fertility-prev" aria-label="Previous preview">‹</button>
-
-      <div class="fertility-carousel-dots" id="fertility-carousel-dots">
-        <button class="fertility-carousel-dot" type="button" aria-label="Show preview 1" aria-current="true"></button>
-        <button class="fertility-carousel-dot" type="button" aria-label="Show preview 2" aria-current="false"></button>
-        <button class="fertility-carousel-dot" type="button" aria-label="Show preview 3" aria-current="false"></button>
-        <button class="fertility-carousel-dot" type="button" aria-label="Show preview 4" aria-current="false"></button>
-      </div>
-
-      <button class="fertility-carousel-arrow" type="button" id="fertility-next" aria-label="Next preview">›</button>
-    </div>
-
-    <p class="fertility-preview-note">
-      Swipe or use the arrows to explore. Select a page to view it larger.
-    </p>
-
-  </div>
-</section>
-
-<script>
-(function () {
-  var carousel = document.getElementById('fertility-carousel');
-  if (!carousel || carousel.dataset.initialized === 'true') return;
-  carousel.dataset.initialized = 'true';
-
-  var track = document.getElementById('fertility-carousel-track');
-  var slides = Array.from(track.querySelectorAll('.fertility-slide'));
-  var dots = Array.from(document.querySelectorAll('#fertility-carousel-dots button'));
-  var previous = document.getElementById('fertility-prev');
-  var next = document.getElementById('fertility-next');
-
-  if (!slides.length) return;
-
-  var current = 0;
-
-  function goTo(index) {
-    current = Math.max(0, Math.min(index, slides.length - 1));
-    slides[current].scrollIntoView({
-      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
-      block: 'nearest',
-      inline: 'center'
-    });
-    update();
-  }
-
-  function update() {
-    dots.forEach(function (dot, index) {
-      dot.setAttribute('aria-current', index === current ? 'true' : 'false');
-    });
-    previous.disabled = current === 0;
-    next.disabled = current === slides.length - 1;
-    previous.style.opacity = current === 0 ? '.4' : '1';
-    next.style.opacity = current === slides.length - 1 ? '.4' : '1';
-  }
-
-  previous.addEventListener('click', function () {
-    goTo(current - 1);
-  });
-
-  next.addEventListener('click', function () {
-    goTo(current + 1);
-  });
-
-  dots.forEach(function (dot, index) {
-    dot.addEventListener('click', function () {
-      goTo(index);
-    });
-  });
-
-  var ticking = false;
-
-  track.addEventListener('scroll', function () {
-    if (ticking) return;
-    ticking = true;
-
-    window.requestAnimationFrame(function () {
-      var trackCenter = track.getBoundingClientRect().left + track.clientWidth / 2;
-      var closest = 0;
-      var distance = Infinity;
-
-      slides.forEach(function (slide, index) {
-        var rect = slide.getBoundingClientRect();
-        var center = rect.left + rect.width / 2;
-        var difference = Math.abs(trackCenter - center);
-
-        if (difference < distance) {
-          distance = difference;
-          closest = index;
-        }
-      });
-
-      current = closest;
-      update();
-      ticking = false;
-    });
-  });
-
-  update();
-})();
-</script>
 
 <!-- TRADITIONS -->
 
