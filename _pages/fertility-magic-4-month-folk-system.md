@@ -1,4 +1,3 @@
-
 ---
 layout: single
 title: "Fertility Magic: The 4-Month Folk System"
