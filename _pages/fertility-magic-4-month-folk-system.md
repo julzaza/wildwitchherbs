@@ -81,23 +81,23 @@ faq:
   margin-bottom: 1rem;
 }
 
+/* FULL-WIDTH FERTILITY HERO */
+
 .fertility-hero {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
   gap: 0;
-  align-items: stretch;
   margin: 0 0 4rem;
   background: var(--fertility-parchment);
 }
 
 .fertility-hero-image {
+  width: 100%;
   min-width: 0;
-  min-height: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   overflow: hidden;
-  background: var(--fertility-parchment);
+  margin: 0;
 }
 
 .fertility-hero-image picture {
@@ -109,20 +109,37 @@ faq:
   display: block;
   width: 100%;
   height: auto;
+  max-width: 100%;
+  max-height: none;
   min-height: 0;
-  max-height: 650px;
-  object-fit: contain;
-  object-position: center;
+  object-fit: initial;
 }
-}
+
+/* TEXT BELOW THE BANNER */
 
 .fertility-hero-copy {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: clamp(1.8rem, 4vw, 3.5rem);
+  align-items: flex-start;
+  width: 100%;
+  padding: clamp(2rem, 5vw, 4rem);
 }
 
+.fertility-hero h1 {
+  font-size: clamp(2.3rem, 4vw, 3.5rem);
+  line-height: 1.12;
+  font-weight: normal;
+  color: var(--fertility-moss-dark);
+  margin: 0 0 1.3rem;
+}
+
+.fertility-hero-intro {
+  font-size: 1.08rem;
+  line-height: 1.8;
+  max-width: 900px;
+  margin-bottom: 1.4rem;
+}
 .fertility-hero h1 {
   font-size: clamp(2.3rem, 4.5vw, 3.7rem);
   line-height: 1.12;
