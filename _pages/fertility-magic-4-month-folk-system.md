@@ -544,6 +544,17 @@ faq:
   background: #fff;
 }
 
+  .fertility-cta .fertility-button,
+.fertility-cta .fertility-button:link,
+.fertility-cta .fertility-button:visited,
+.fertility-cta .fertility-button:hover,
+.fertility-cta .fertility-button:focus,
+.fertility-cta .fertility-button:active {
+    background: #f5f2ea !important;
+    color: #40513a !important;
+    -webkit-text-fill-color: #40513a !important;
+}
+
 .fertility-faq {
   max-width: 850px;
   margin: 0 auto;
