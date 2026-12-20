@@ -277,33 +277,29 @@ faq:
 
 .fertility-cycle-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1px;
   background: rgba(89,107,75,.22);
   margin-top: 2rem;
+  width: 100%;
 }
 
 .fertility-month {
   background: var(--fertility-sage);
-  padding: 1.5rem 1.1rem;
-}
-
-.fertility-month-number {
-  font-family: Arial, sans-serif;
-  font-size: .7rem;
-  color: var(--fertility-red);
-  letter-spacing: .15em;
-  text-transform: uppercase;
+  min-width: 0;
+  padding: 1.7rem 1.5rem;
+  overflow-wrap: break-word;
 }
 
 .fertility-month h3 {
-  font-size: 1.35rem;
+  font-size: 1.4rem;
   margin: .65rem 0;
+  overflow-wrap: break-word;
 }
 
 .fertility-month p {
-  font-size: .9rem;
-  line-height: 1.7;
+  font-size: .95rem;
+  line-height: 1.75;
   margin-bottom: 0;
 }
 
