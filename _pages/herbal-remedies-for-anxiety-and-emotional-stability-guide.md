@@ -43,6 +43,38 @@ faq:
   - question: "Can anxiety tea be used daily?"
     answer: "Yes, gentle herbs like chamomile and lemon balm are traditionally used daily, while stronger herbs are used as needed."
 ---
+<style>
+/* Match the Fertility guide button palette and treatment */
+.guide-button {
+  display: inline-block;
+  padding: 1rem 1.7rem;
+  background: #596b4b;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-family: Arial, sans-serif;
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  text-decoration: none !important;
+  border: 0;
+  border-radius: 0;
+  transition: background .2s ease;
+}
+.guide-button:link,
+.guide-button:visited,
+.guide-button:hover,
+.guide-button:focus,
+.guide-button:active {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+.guide-button:hover,
+.guide-button:focus {
+  background: #40513a;
+}
+</style>
+
 You already know which herbs are “good for anxiety.
 You’ve read the lists.
 
@@ -98,18 +130,7 @@ You don’t use all of them at once.
 You learn which one matches your state and return to it when it matters.
 
 <div style="margin: 30px 0; text-align: center;">
-  <a href="https://wildwitchherbs.gumroad.com/l/herbal-remedies-for-anxiety" 
-     target="_blank" 
-     style="
-       display: inline-block;
-       padding: 16px 32px;
-       background-color: #2f3e2f;
-       color: #ffffff !important;
-       text-decoration: none;
-       border-radius: 4px;
-       font-size: 1.05em;
-       letter-spacing: 0.03em;
-       font-weight: 600;">
+  <a class="guide-button" href="https://wildwitchherbs.gumroad.com/l/herbal-remedies-for-anxiety" target="_blank" rel="noopener">
     Get the Anxiety Herbal Tea Guide → $10
   </a>
   <p style="margin-top: 12px; font-size: 0.85em; color: #666; letter-spacing: 0.02em;">
@@ -201,18 +222,7 @@ Included: a few easy witchy practices you can do while holding the mug.
 If you want the full set of blends, already structured **so you don’t have to think in the moment**, you can access the full guide here:
 
 <div style="margin: 30px 0; text-align: center;">
-  <a href="https://wildwitchherbs.gumroad.com/l/herbal-remedies-for-anxiety" 
-     target="_blank" 
-     style="
-       display: inline-block;
-       padding: 16px 32px;
-       background-color: #2f3e2f;
-       color: #ffffff !important;
-       text-decoration: none;
-       border-radius: 4px;
-       font-size: 1.05em;
-       letter-spacing: 0.03em;
-       font-weight: 600;">
+  <a class="guide-button" href="https://wildwitchherbs.gumroad.com/l/herbal-remedies-for-anxiety" target="_blank" rel="noopener">
     Get the Anxiety Herbal Tea Guide → $10
   </a>
   <p style="margin-top: 12px; font-size: 0.85em; color: #666; letter-spacing: 0.02em;">
