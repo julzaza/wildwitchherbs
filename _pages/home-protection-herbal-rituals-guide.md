@@ -1,5 +1,6 @@
 ---
 layout: single
+product_id: protective-guide
 title: "Herbal Home Protection: A Witchcraft Ritual Guide"
 categories: [folklore-ancestral, herbal-magic]
 tags: [herbal protection, folk magic, home protection, threshold magic, protective herbs, banishing rituals]
