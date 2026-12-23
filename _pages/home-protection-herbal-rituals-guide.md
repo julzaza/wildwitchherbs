@@ -32,6 +32,38 @@ faq:
     answer: "In folk traditions, certain plants were used as living boundaries when placed at entrances or windows. Their role was not dramatic but steady, forming part of the home’s ongoing protection."
     
 ---
+<style>
+/* Match the Fertility guide button palette and treatment */
+.guide-button {
+  display: inline-block;
+  padding: 1rem 1.7rem;
+  background: #596b4b;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-family: Arial, sans-serif;
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  text-decoration: none !important;
+  border: 0;
+  border-radius: 0;
+  transition: background .2s ease;
+}
+.guide-button:link,
+.guide-button:visited,
+.guide-button:hover,
+.guide-button:focus,
+.guide-button:active {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+.guide-button:hover,
+.guide-button:focus {
+  background: #40513a;
+}
+</style>
+
 
 You've cleansed the space. You've burned the herbs. You've set the intentions.
 
@@ -56,18 +88,7 @@ What has been removed must be kept out.
 ## 13 Folk Workings for People Whose Protection Isn't Holding
 
 <div style="margin: 30px 0; text-align: center;">
-  <a href="https://wildwitchherbs.gumroad.com/l/witchy-protective-herbs-for-the-home" 
-     target="_blank" 
-     style="
-       display: inline-block;
-       padding: 16px 32px;
-       background-color: #2f3e2f;
-       color: #ffffff !important;
-       text-decoration: none;
-       border-radius: 4px;
-       font-size: 1.05em;
-       letter-spacing: 0.03em;
-       font-weight: 600;">
+  <a class="guide-button" href="https://wildwitchherbs.gumroad.com/l/witchy-protective-herbs-for-the-home" target="_blank" rel="noopener">
     Get the Complete Home Protection Guide → $12
   </a>
   <p style="margin-top: 12px; font-size: 0.85em; color: #666; letter-spacing: 0.02em;">
@@ -187,18 +208,7 @@ Each one is placed where it belongs: entry, clearing, holding, or maintenance; s
 The full set of methods, written with exact instructions and correct use, can be found here:
 
 <div style="margin: 30px 0; text-align: center;">
-  <a href="https://wildwitchherbs.gumroad.com/l/witchy-protective-herbs-for-the-home" 
-     target="_blank" 
-     style="
-       display: inline-block;
-       padding: 16px 32px;
-       background-color: #2f3e2f;
-       color: #ffffff !important;
-       text-decoration: none;
-       border-radius: 4px;
-       font-size: 1.05em;
-       letter-spacing: 0.03em;
-       font-weight: 600;">
+  <a class="guide-button" href="https://wildwitchherbs.gumroad.com/l/witchy-protective-herbs-for-the-home" target="_blank" rel="noopener">
     Get the Complete Home Protection System → $12
   </a>
   <p style="margin-top: 12px; font-size: 0.85em; color: #666; letter-spacing: 0.02em;">
