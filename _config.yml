@@ -262,6 +262,24 @@ defaults:
     values:
       author_profile: false
 
+  - scope:
+      path: "_pages/fertility-magic-4-month-folk-system.md"
+      type: pages
+    values:
+      product_id: fertility-guide
+
+  - scope:
+      path: "_pages/home-protection-herbal-rituals-guide.md"
+      type: pages
+    values:
+      product_id: protective-guide
+
+  - scope:
+      path: "_pages/herbal-remedies-for-anxiety-and-emotional-stability-guide.md"
+      type: pages
+    values:
+      product_id: anxiety-guide
+
 # ------------------------------
 # Site Categories Configuration
 # ------------------------------
