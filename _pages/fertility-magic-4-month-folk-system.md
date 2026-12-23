@@ -759,7 +759,7 @@ faq:
     </a>
 
     <div class="fertility-meta">
-      92 illustrated pages · PDF · Instant access after purchase
+      92 illustrated pages · Printable PDF · Instant access after purchase
     </div>
   </div>
 
