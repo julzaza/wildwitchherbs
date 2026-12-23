@@ -1,32 +1,50 @@
-
 - id: fertility-guide
-  name: "Fertility Magic: The 4-Month Folk System – Digital PDF Guide"
-  description: "A 92-page illustrated digital guide exploring European folk fertility traditions, with particular inspiration from Balkan and Slavic folklore. Includes a structured four-month ritual system, traditional herbal knowledge, six tea blend recipes, fertility baths, menstrual offerings, ancestral petitions, seed blessings, household rituals and a collection of additional folk workings."
+  name: "Fertility Magic: The 4-Month Folk System"
+  description: "A 92-page digital guide exploring European folk fertility traditions, with particular inspiration from Balkan and Slavic folklore. Includes seven sections covering traditional plant symbolism, herbal preparations, a structured four-month ritual cycle, an extensive ritual library, a three-week restoration cycle after loss, and protective customs after conception."
   price: 19.95
   currency: USD
   url: "/fertility-magic-4-month-folk-system/"
+  image: "/assets/images/heroes/fertility-magic-4-month-folk-system-page/4-month-fertility-guide-floral-cover.webp"
+  image_alt: "Fertility Magic four-month folk fertility guide, illustrated floral cover"
   sku: "PDF-FERTILITY-GUIDE"
   availability: "InStock"
   condition: "NewCondition"
+  featured: true
+  shop_label: "01 / Fertility & Folk Tradition"
+  shop_subtitle: "The 4-Month Folk Fertility System"
+  shop_description: "A structured four-month guide bringing together Balkan and Slavic-inspired fertility traditions, traditional plant knowledge, ancestral ritual practice, offerings and seasonal workings."
+  shop_details: "92 PAGES · DIGITAL GRIMOIRE · PDF"
 
 - id: protective-guide
-  name: "Herbal Home Protection – Folk Rituals & Witchcraft Guide PDF"
-  description: "A practical digital guide to herbal home protection inspired by European folk traditions. Explore 13 protective workings covering threshold protection, herbal cleansing, smoke rituals, boundary-setting, protective charms and living plant protection. Includes detailed instructions for choosing the right working for your home and situation."
+  name: "Herbal Home Protection: Folk Rituals & Witchcraft Guide"
+  description: "A practical digital guide to herbal home protection inspired by European folk traditions. Explore 13 protective workings covering threshold protection, herbal cleansing, smoke rituals, boundary-setting, protective charms and living plant protection, with instructions for choosing an appropriate working for your home and situation."
   price: 12.00
   currency: USD
   url: "/home-protection-herbal-rituals-guide/"
-  image: "/assets/images/protective-herbal-home-rituals-guide.webp"
+  image: "/assets/images/heroes/home-protection-herbal-rituals-guide/1280x400px-criss-crossed-spoons-with-herbs.webp"
+  image_alt: "Criss-crossed wooden spoons with herbs for traditional home protection"
   sku: "PDF-PROTECTION-GUIDE"
   availability: "InStock"
   condition: "NewCondition"
+  featured: false
+  shop_label: "Household Protection"
+  shop_subtitle: "Folk-Based Ritual Workings"
+  shop_description: "A practical approach to protecting your home: secure the entry, clear what has settled, hold the boundary and use living protection."
+  shop_details: "DIGITAL GUIDE · PDF"
 
 - id: anxiety-guide
-  name: "Herbal Remedies for Anxiety – 5 Tea Blends + Bonus Recipe PDF"
-  description: "A practical herbal tea guide featuring five targeted tea blend recipes and one bonus infusion for different experiences of anxiety, emotional overwhelm, physical tension and restless nights. Includes ingredient quantities, preparation instructions and guidance on when to use each blend, with simple accompanying herbal rituals."
+  name: "Herbal Remedies for Anxiety: 5 Tea Blends + Bonus Recipe"
+  description: "A practical digital herbal tea guide featuring five targeted tea blend recipes plus a bonus recipe for different experiences of anxiety, emotional overwhelm, physical tension and restless nights. Includes ingredient quantities, preparation instructions and guidance on using each blend."
   price: 10.00
   currency: USD
   url: "/herbal-remedies-for-anxiety-and-emotional-stability-guide/"
-  image: "/assets/images/herbal-remedies-anxiety-guide.webp"
+  image: "/assets/images/heroes/herbal-remedies-for-anxiety-and-emotional-stability-guide/800x1000pxchamomile-tea-brewing.webp"
+  image_alt: "Chamomile tea prepared as part of a herbal tea guide"
   sku: "PDF-ANXIETY-GUIDE"
   availability: "InStock"
   condition: "NewCondition"
+  featured: false
+  shop_label: "Herbal Preparations"
+  shop_subtitle: "5 Tea Blends + Bonus Recipe"
+  shop_description: "A structured collection of herbal tea blends for different experiences of anxiety, with quantities, preparation instructions and guidance on each recipe."
+  shop_details: "DIGITAL GUIDE · PDF"
