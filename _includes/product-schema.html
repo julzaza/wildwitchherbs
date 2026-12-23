@@ -1,0 +1,30 @@
+{% assign product = site.data.products | where: "id", page.product_id | first %}
+{% if product %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": {{ page.url | absolute_url | append: "#product" | jsonify }},
+  "name": {{ product.name | jsonify }},
+  "description": {{ product.description | jsonify }},
+  "image": [
+    {{ product.image | absolute_url | jsonify }}
+  ],
+  "sku": {{ product.sku | jsonify }},
+  "category": "Digital PDF guide",
+  "url": {{ page.url | absolute_url | jsonify }},
+  "offers": {
+    "@type": "Offer",
+    "url": {{ page.url | absolute_url | jsonify }},
+    "price": {{ product.price | append: "" | jsonify }},
+    "priceCurrency": {{ product.currency | jsonify }},
+    "availability": {{ product.availability | prepend: "https://schema.org/" | jsonify }},
+    "itemCondition": {{ product.condition | prepend: "https://schema.org/" | jsonify }},
+    "seller": {
+      "@type": "Organization",
+      "name": {{ site.title | jsonify }}
+    }
+  }
+}
+</script>
+{% endif %}
