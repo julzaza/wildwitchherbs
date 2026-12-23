@@ -26,7 +26,7 @@ layout: default
   {% endif %}
 
   <!-- TITLE -->
-  {% if page.title %}
+  {% if page.title and page.show_page_title != false %}
     <header>
       <h1 class="page__title">{{ page.title }}</h1>
     </header>
