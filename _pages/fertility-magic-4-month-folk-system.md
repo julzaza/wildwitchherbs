@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Fertility Magic: The 4-Month Folk System"
+show_page_title: false
 product_id: fertility-guide
 
 permalink: /fertility-magic-4-month-folk-system/
