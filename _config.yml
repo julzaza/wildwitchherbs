@@ -19,7 +19,7 @@ title                    : "Wild Witch Herbs"
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "Wild Witch Herbs"
-description              : "description: "Balkan and Slavic herbal folklore, traditional plant knowledge, ancestral customs and old European folk magic.""
+description              : "Balkan and Slavic herbal folklore, traditional plant knowledge, ancestral customs and old European folk magic."
 url                      : https://wildwitchherbs.com
 baseurl                  : # the subpath of your site, e.g. "/blog"
 future: true
