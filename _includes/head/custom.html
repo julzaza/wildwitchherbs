@@ -27,19 +27,19 @@
 
   var products = {
     "/fertility-magic-4-month-folk-system/": {
-      id: "fertility-magic",
+      id: "fertility-guide",
       name: "Fertility Magic: The 4-Month Folk System",
       gumroad: "fertility-magic",
       category: "fertility"
     },
     "/home-protection-herbal-rituals-guide/": {
-      id: "home-protection",
+      id: "protective-guide",
       name: "Herbal Home Protection Guide",
       gumroad: "witchy-protective-herbs-for-the-home",
       category: "protection"
     },
     "/herbal-remedies-for-anxiety-and-emotional-stability-guide/": {
-      id: "anxiety-herbal-guide",
+      id: "anxiety-guide",
       name: "Herbal Remedies for Anxiety Guide",
       gumroad: "herbal-remedies-for-anxiety",
       category: "herbalism"
@@ -93,12 +93,12 @@
       });
       if (typeof window.gtag === "function") {
         window.gtag("event", "view_item", {
-          currency: "EUR",
+          currency: "USD",
           items: [{ item_id: product.id, item_name: product.name, item_category: product.category }]
         });
       }
       // Preserve the existing fertility funnel event name for historical comparisons.
-      if (product.id === "fertility-magic") {
+      if (product.id === "fertility-guide") {
         send("fertility_guide_page_view", { item_id: product.id, item_name: product.name });
       }
     } else if (articleCategory !== "general") {
@@ -130,7 +130,7 @@
             offer_text: linkLabel(entry.target)
           };
           send("product_offer_cta_impression", params);
-          if (linkedProduct.id === "fertility-magic") send("fertility_offer_view", params);
+          if (linkedProduct.id === "fertility-guide") send("fertility_offer_view", params);
           observer.unobserve(entry.target);
         });
       }, { threshold: 0.25 });
