@@ -1,30 +1,32 @@
+
+- id: fertility-guide
+  name: "Fertility Magic: The 4-Month Folk System – Digital PDF Guide"
+  description: "A 92-page illustrated digital guide exploring European folk fertility traditions, with particular inspiration from Balkan and Slavic folklore. Includes a structured four-month ritual system, traditional herbal knowledge, six tea blend recipes, fertility baths, menstrual offerings, ancestral petitions, seed blessings, household rituals and a collection of additional folk workings."
+  price: 19.95
+  currency: USD
+  url: "/fertility-magic-4-month-folk-system/"
+  sku: "PDF-FERTILITY-GUIDE"
+  availability: "InStock"
+  condition: "NewCondition"
+
 - id: protective-guide
-  name: "Protective Herbal Home Rituals Guide – PDF"
+  name: "Herbal Home Protection – Folk Rituals & Witchcraft Guide PDF"
+  description: "A practical digital guide to herbal home protection inspired by European folk traditions. Explore 13 protective workings covering threshold protection, herbal cleansing, smoke rituals, boundary-setting, protective charms and living plant protection. Includes detailed instructions for choosing the right working for your home and situation."
   price: 12.00
   currency: USD
-  url: "/shop/#protective-herbal-home-rituals-guide"
+  url: "/home-protection-herbal-rituals-guide/"
   image: "/assets/images/protective-herbal-home-rituals-guide.webp"
   sku: "PDF-PROTECTION-GUIDE"
   availability: "InStock"
   condition: "NewCondition"
 
 - id: anxiety-guide
-  name: "Herbal Remedies for Anxiety – Tea Blend Guide PDF"
+  name: "Herbal Remedies for Anxiety – 5 Tea Blends + Bonus Recipe PDF"
+  description: "A practical herbal tea guide featuring five targeted tea blend recipes and one bonus infusion for different experiences of anxiety, emotional overwhelm, physical tension and restless nights. Includes ingredient quantities, preparation instructions and guidance on when to use each blend, with simple accompanying herbal rituals."
   price: 10.00
   currency: USD
-  url: "/shop/#anxiety-tea-blend-guide"
+  url: "/herbal-remedies-for-anxiety-and-emotional-stability-guide/"
   image: "/assets/images/herbal-remedies-anxiety-guide.webp"
   sku: "PDF-ANXIETY-GUIDE"
   availability: "InStock"
   condition: "NewCondition"
-
-- id: artemisia-annua-seeds
-  name: "Artemisia Annua Seeds – Wild Balkan Strain"
-  price: 5.00
-  currency: USD
-  url: "/shop/#artemisia-annua-seeds"
-
-  sku: "SEEDS-WILD-ARTEMISIA"
-  availability: "InStock"
-  condition: "NewCondition"
-  description: "These Artemisia annua seeds descend from hardy Balkan-grown plants shaped by intense sun, dry winds, and mineral-rich earth. Untouched by commercial breeding, they carry the fierce resilience this ancient herb is known for. Around 0.02 grams per packet."
