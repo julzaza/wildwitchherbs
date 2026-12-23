@@ -223,7 +223,7 @@ If you want the full set of blends, already structured **so you don’t have to 
 
 <div style="margin: 30px 0; text-align: center;">
   <a class="guide-button" href="https://wildwitchherbs.gumroad.com/l/herbal-remedies-for-anxiety" target="_blank" rel="noopener">
-    Get the Anxiety Herbal Tea Guide → $10
+   →  Get Your Copy $10
   </a>
   <p style="margin-top: 12px; font-size: 0.85em; color: #666; letter-spacing: 0.02em;">
     PDF · Instant download · Yours to keep
