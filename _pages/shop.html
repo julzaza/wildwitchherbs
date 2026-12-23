@@ -245,146 +245,56 @@ permalink: /shop/
     </div>
   </header>
 
-  <!-- FEATURED GUIDE -->
+  {% assign featured_products = site.data.products | where: "featured", true %}
+  {% assign other_products = site.data.products | where: "featured", false %}
 
-  <p class="shop-section-label">The featured guide</p>
+  {% for product in featured_products %}
+    <p class="shop-section-label">The featured guide</p>
 
-  <article class="shop-card shop-featured">
-
-    <a href="/fertility-magic-4-month-folk-system/">
-      <!-- Replace with your actual fertility guide cover image -->
-      <img
-        class="shop-image"
-        src="/assets/images/heroes/fertility-magic-4-month-folk-system-page/4-month-fertility-guide-floral-cover.webp"
-        alt="Four-month Balkan and Slavic folk fertility guide">
-    </a>
-
-    <div class="shop-card-content">
-
-      <div class="shop-number">01 &nbsp; / &nbsp; Fertility & Folk Tradition</div>
-
-      <h2>Fertility Magic</h2>
-
-      <div class="shop-subtitle">
-        The 4-Month Folk Fertility System
-      </div>
-
-      <p class="shop-description">
-        A 4-month journey through Balkan and Slavic fertility
-        traditions, herbal knowledge and ancestral ritual practice.
-
-        <br><br>
-
-        Not another collection of disconnected spells.
-        A structured guide bringing together traditional workings,
-        plant preparations, offerings and seasonal practices.
-      </p>
-
-      <div class="shop-details">
-        92 PAGES &nbsp; · &nbsp; DIGITAL GRIMOIRE &nbsp; · &nbsp; PDF
-      </div>
-
-      <a class="shop-button"
-         href="/fertility-magic-4-month-folk-system/">
-        Explore the Fertility Guide →
+    <article class="shop-card shop-featured">
+      <a href="{{ product.url | relative_url }}">
+        <img
+          class="shop-image"
+          src="{{ product.image | relative_url }}"
+          alt="{{ product.image_alt | escape }}"
+          loading="eager">
       </a>
 
-    </div>
-  </article>
+      <div class="shop-card-content">
+        <div class="shop-number">{{ product.shop_label | escape }}</div>
+        <h2>{{ product.name | escape }}</h2>
+        <div class="shop-subtitle">{{ product.shop_subtitle | escape }}</div>
+        <p class="shop-description">{{ product.shop_description | escape }}</p>
+        <div class="shop-details">{{ product.shop_details | escape }}</div>
+        <a class="shop-button" href="{{ product.url | relative_url }}">Explore the Guide &rarr;</a>
+      </div>
+    </article>
+  {% endfor %}
 
-
-  <!-- OTHER GUIDES -->
-
-  <p class="shop-section-label" style="margin-top:3.5rem;">
-    More from the collection
-  </p>
+  <p class="shop-section-label" style="margin-top:3.5rem;">More from the collection</p>
 
   <div class="shop-secondary">
-
-    <!-- HOME PROTECTION -->
-
-    <article class="shop-card">
-
-      <a href="/home-protection-herbal-rituals-guide/">
-        <!-- Replace with actual protection guide image -->
-        <img
-          class="shop-image"
-          src="/assets/images/heroes/home-protection-herbal-rituals-guide/1280x400px-criss-crossed-spoons-with-herbs.webp"
-          alt="Herbal home protection folk ritual guide">
-      </a>
-
-      <div class="shop-card-content">
-
-        <div class="shop-number">02 &nbsp; / &nbsp; Household Protection</div>
-
-        <h2>Herbal Home Protection</h2>
-
-        <div class="shop-subtitle">
-          Folk-Based Ritual Workings
-        </div>
-
-        <p class="shop-description">
-          Practical approach to protecting your home:
-          secure the entry, clear what has settled,
-          hold the boundary and use living protection.
-
-        </p>
-
-        <div class="shop-details">
-          DIGITAL GUIDE &nbsp; · &nbsp; PDF
-        </div>
-
-        <a class="shop-button"
-           href="/home-protection-herbal-rituals-guide/">
-          Explore the Guide →
+    {% for product in other_products %}
+      <article class="shop-card">
+        <a href="{{ product.url | relative_url }}">
+          <img
+            class="shop-image"
+            src="{{ product.image | relative_url }}"
+            alt="{{ product.image_alt | escape }}"
+            loading="lazy">
         </a>
 
-      </div>
-    </article>
-
-
-    <!-- ANXIETY -->
-
-    <article class="shop-card">
-
-      <a href="/herbal-remedies-for-anxiety-and-emotional-stability-guide/">
-        <!-- Replace with actual anxiety guide image -->
-        <img
-          class="shop-image"
-          src="/assets/images/heroes/herbal-remedies-for-anxiety-and-emotional-stability-guide/1280x400pxchamomile-tea-brewing.webp"
-          alt="Herbal remedies for anxiety tea blend guide">
-      </a>
-
-      <div class="shop-card-content">
-
-        <div class="shop-number">03 &nbsp; / &nbsp; Herbal Preparations</div>
-
-        <h2>Herbal Remedies for Anxiety</h2>
-
-        <div class="shop-subtitle">
-          6 Targeted Tea Recipes
+        <div class="shop-card-content">
+          <div class="shop-number">{{ product.shop_label | escape }}</div>
+          <h2>{{ product.name | escape }}</h2>
+          <div class="shop-subtitle">{{ product.shop_subtitle | escape }}</div>
+          <p class="shop-description">{{ product.shop_description | escape }}</p>
+          <div class="shop-details">{{ product.shop_details | escape }}</div>
+          <a class="shop-button" href="{{ product.url | relative_url }}">Explore the Guide &rarr;</a>
         </div>
-
-        <p class="shop-description">
-          Tea blends for different
-          states of anxiety: quantities, preparation
-          instructions and guidance on when to use each blend.
-        </p>
-
-        <div class="shop-details">
-          DIGITAL GUIDE &nbsp; · &nbsp; PDF
-        </div>
-
-        <a class="shop-button"
-           href="/herbal-remedies-for-anxiety-and-emotional-stability-guide/">
-          Explore the Guide →
-        </a>
-
-      </div>
-    </article>
-
+      </article>
+    {% endfor %}
   </div>
-
 
   <footer class="shop-footer">
     <p>
