@@ -89,7 +89,7 @@ What has been removed must be kept out.
 
 <div style="margin: 30px 0; text-align: center;">
   <a class="guide-button" href="https://wildwitchherbs.gumroad.com/l/witchy-protective-herbs-for-the-home" target="_blank" rel="noopener">
-    Get the Complete Home Protection Guide → $12
+    Get the Home Protection Guide → $12
   </a>
   <p style="margin-top: 12px; font-size: 0.85em; color: #666; letter-spacing: 0.02em;">
     Printable PDF · Instant download · Yours to keep
