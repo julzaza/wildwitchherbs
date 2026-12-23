@@ -1,5 +1,6 @@
 ---
 layout: single
+product_id: anxiety-guide
 title: "Herbal Remedies for Anxiety: 5 Tea Blend Recipes That Work"
 permalink: /herbal-remedies-for-anxiety-and-emotional-stability-guide/
 
