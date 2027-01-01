@@ -731,7 +731,7 @@ faq:
         media="(max-width: 700px)"
         srcset="/assets/images/heroes/fertility-magic-4-month-folk-system-page/800x1000px-floral-cover.webp">
       <img
-        src="/assets/images/heroes/fertility-magic-4-month-folk-system-page/4-month-fertility-guide-floral-cover.webp"
+        src="/assets/images/heroes/fertility-magic-4-month-folk-system-page/1280x400px-fertility-guide-cover-white.webp"
         alt="Red floral embroidery and red thread on natural hemp fabric"
         fetchpriority="high">
     </picture>
