@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Herbs"
+description: "Explore the folklore and traditional uses of magical herbs, from mugwort and protective plants to dream herbs, plant symbolism and botanical lore."
 permalink: /herbs/
 categories: [herbal-magic, natural-healing]
 ---
