@@ -731,7 +731,7 @@ faq:
         media="(max-width: 700px)"
         srcset="/assets/images/heroes/fertility-magic-4-month-folk-system-page/800x1000px-fertility-magic-guide-cover-white3.webp">
       <img
-        src="/assets/images/heroes/fertility-magic-4-month-folk-system-page/1280x400px-fertility-guide-cover-white3.webp"
+        src="/assets/images/heroes/fertility-magic-4-month-folk-system-page/1280x400px-fertility-guide-cover-white2.webp"
         alt="cover image of the Fertility Magic Folk Guide, white with florals"
         fetchpriority="high">
     </picture>
