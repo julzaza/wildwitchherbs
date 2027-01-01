@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Folk Remedies"
+description: "Traditional herbal remedies, seasonal teas, household cures and practical folk herbalism, with a focus on the plants and healing customs of Europe."
 permalink: /folk-remedies/
 categories: [natural-healing]
 ---
