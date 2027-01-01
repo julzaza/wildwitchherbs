@@ -52,9 +52,7 @@ Milk fed not only the living.
 
 **It fed the unseen world too.**
 
-Ordinary foods, herbs, and household customs became part of women's fertility traditions. You'll find them woven into my **[Folk Fertility Magic: A Guided 4-Month Ritual System](https://wildwitchherbs.gumroad.com/l/fertility-magic)**. 
-
-Rather than presenting isolated spells, it brings together herbal folklore, menstrual rites, moon cycles, ancestral customs, and a step-by-step practice.
+Ordinary foods, herbs, and household customs became part of women's fertility traditions. You'll find them woven into my **[Folk Fertility Magic: A Guided 4-Month Ritual System](/fertility-magic-4-month-folk-system/)**. It brings together herbal folklore, menstrual rites,  ancestral customs, and a step-by-step practice.
 
 ---
 
