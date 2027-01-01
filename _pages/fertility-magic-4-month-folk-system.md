@@ -729,7 +729,7 @@ faq:
     <picture>
       <source
         media="(max-width: 700px)"
-        srcset="/assets/images/heroes/fertility-magic-4-month-folk-system-page/800x1000px-floral-cover.webp">
+        srcset="/assets/images/heroes/fertility-magic-4-month-folk-system-page/800x1000px-fertility-magic-guide-cover-white.webp">
       <img
         src="/assets/images/heroes/fertility-magic-4-month-folk-system-page/1280x400px-fertility-guide-cover-white.webp"
         alt="Red floral embroidery and red thread on natural hemp fabric"
