@@ -35,8 +35,6 @@ faq:
 
 ---
 
-## The Village Healer
-
 Before healing became clinical, it was practical.
 
 Cuts needed closing. Fevers needed breaking. Infections needed stopping before they spread.
