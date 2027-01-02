@@ -46,9 +46,7 @@ Here are some of the most time-honored fertility rituals drawn from European, Sl
 
 For a deeper look into how land, livestock, and lineage were bound into one cycle of creation, explore **[Old World Fertility Magic: Land, Animals & Ancestral Life-Force](/old-world-fertility-magic/)**. It is a broader ancestral map of how magic moved through soil, hearth, and body.
 
-If you are looking for a more structured, step-by-step path rather than individual rituals, explore the **[Fertility Magic Guidebook](https://wildwitchherbs.gumroad.com/l/fertility-magic)**.
-
-Inside, you’ll find a complete 4-month journey weaving together fertility rituals, herbal wisdom, ancestral practices, moon-cycle work, and sacred ceremonies designed to guide you through each stage of the process.
+If you are looking for a more structured, step-by-step path rather than individual rituals, explore the **[Fertility Magic Guidebook](/fertility-magic-4-month-folk-system/)**, a complete 4-month journey weaving together fertility rituals, herbal wisdom, ancestral practices. 
 
 ---
 
