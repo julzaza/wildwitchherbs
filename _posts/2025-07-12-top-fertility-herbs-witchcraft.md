@@ -42,7 +42,7 @@ faq:
 
 Fertility has always been a sacred mystery, one woven with the threads of moon cycles, soil magic, and the whispering spirits of plants. **For centuries, witches, midwives, and herbalists turned to nature to guide life into being**. These herbs are omens, offerings, and allies in the ancient rites of creation.
 
-These plants are only one thread in the larger tapestry of fertility magic. If you are looking for a **complete ritual framework that brings herbs, seasonal timing, ancestral practices, and sacred workings together**, explore the **[Fertility Magic Guidebook: A 4-Month Old World Ritual System for Conception](/fertility-magic-4-month-folk-system/)**.
+These plants are only one thread in the larger tapestry of fertility magic. If you are looking for a **complete ritual framework that brings herbs, seasonal timing, ancestral practices, and sacred workings together**, explore the **[Fertility Folk Magic Guidebook](/fertility-magic-4-month-folk-system/)**.
 
 Inside the guidebook, these herbs become part of a guided four-month journey with fertility teas, womb blessings, herbal charms, moon-cycle rituals, and traditional-inspired practices for reconnecting with the rhythms of creation.
 
