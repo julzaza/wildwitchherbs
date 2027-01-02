@@ -41,11 +41,11 @@ Before healing became clinical, it was practical.
 
 Cuts needed closing. Fevers needed breaking. Infections needed stopping before they spread.
 
-The village healer—often called a witch, wise woman, or cunning practitioner—worked with plants not for symbolism, but for results.
+The village healer, often called a witch, wise woman, or cunning practitioner, worked with plants not for symbolism, but for results.
 
 These were not abstract remedies. They were used on wounds, illness, inflammation, and physical weakness.
 
-The herbs below are the foundation of traditional folk medicine—trusted for their ability to support the body, protect health, and restore strength.
+The herbs below are the foundation of traditional folk medicine, trusted for their ability to support the body, protect health, and restore strength.
 
 For emotional and grief-related herbal work, see:
 **[Witchy Herbs for Emotional Healing](/witchy-herbs-anxiety-grief-emotional-healing/)**
@@ -66,7 +66,7 @@ In traditional folk medicine, these plants were used to treat:
 - Respiratory illness  
 - Physical weakness and recovery  
 
-This practical approach is what defined historical herbal healing—treating the body directly and effectively.
+This practical approach is what defined historical herbal healing, treating the body directly and effectively.
 
 ## Core Folk Remedies for Physical Healing
 
