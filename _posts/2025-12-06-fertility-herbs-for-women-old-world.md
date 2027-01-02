@@ -9,7 +9,7 @@ tags: [fertility herbs, women’s magic, womb magic, folklore, witchcraft, herba
 image_mobile: /assets/images/heroes/fertility-herbs-for-women-old-world/800x1000px-poppy-flowers-field-blue-sky.webp
 image_desktop_1280: /assets/images/heroes/fertility-herbs-for-women-old-world/1280x400px-poppy-flowers-field-blue-sky.webp
 teaser: /assets/images/heroes/fertility-herbs-for-women-old-world/800x1000px-poppy-flowers-field-blue-sky.webp
-image_alt: "Ukrainian embroidery red thread on linen birds and florals"
+image_alt: "florals in the field, sky blue background"
 featured: true
 
 
