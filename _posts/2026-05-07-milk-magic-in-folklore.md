@@ -224,7 +224,7 @@ It became one of humanity’s oldest symbols of continuity itself.
 
 Milk was only one thread in a much larger tapestry of fertility folklore. If you are starting your own fertility journey, I have something for you!  
 
-If you'd like to explore how milk offerings, fertility herbs, menstrual rituals, moon phases, and ancestral practices fit together into a single tradition, the **[Folk Fertility Magic](https://wildwitchherbs.gumroad.com/l/fertility-magic)** guides you through a structured 4-month journey, with a Fertility Path Finder to help you choose the practices best suited to your own path.
+If you'd like to explore how milk offerings, fertility herbs, menstrual rituals, moon phases, and ancestral practices fit together into a single tradition, the **[Folk Fertility Magic](/fertility-magic-4-month-folk-system/)** guides you through a structured 4-month journey, with a Fertility Path Finder to help you choose the practices best suited to your own path.
 
 ---
 
