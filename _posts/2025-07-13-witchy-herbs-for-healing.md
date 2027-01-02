@@ -222,7 +222,7 @@ Royal herb of body and spell.
 ### ✦ 13. Elder (Sambucus nigra)
 Tree of witches, ward of the wise.
 
-- Folklore: Said to house the Elder Mother spirit—ask permission before harvesting. Branches were hung over doors to protect against sickness and spells.
+- Folklore: Said to house the Elder Mother spirit, one must ask permission before harvesting. Branches were hung over doors to protect against sickness and spells.
 
 - Healing Uses: Immune support, fever, colds (flowers and berries).
 
