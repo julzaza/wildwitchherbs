@@ -104,6 +104,18 @@ author:
 # Site Footer
 footer:
   links:
+    - label: "Privacy Policy"
+      icon: "fas fa-fw fa-shield-alt"
+      url: "/privacy-policy/"
+    - label: "Terms & Conditions"
+      icon: "fas fa-fw fa-file-contract"
+      url: "/terms/"
+    - label: "Returns & Refund Policy"
+      icon: "fas fa-fw fa-rotate-left"
+      url: "/returns/"
+    - label: "Contact"
+      icon: "fas fa-fw fa-envelope"
+      url: "/contact/"
 
 # Reading Files
 include:
