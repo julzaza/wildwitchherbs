@@ -1,4 +1,3 @@
-
 ---
 layout: single
 title: "Why Modern Hormone Advice Differs From European Folk Medicine"
