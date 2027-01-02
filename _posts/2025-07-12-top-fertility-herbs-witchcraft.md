@@ -44,8 +44,6 @@ Fertility has always been a sacred mystery, one woven with the threads of moon c
 
 These plants are only one thread in the larger tapestry of fertility magic. If you are looking for a **complete ritual framework that brings herbs, seasonal timing, ancestral practices, and sacred workings together**, explore the **[Fertility Folk Magic Guidebook](/fertility-magic-4-month-folk-system/)**.
 
-Inside the guidebook, these herbs become part of a guided four-month journey with fertility teas, womb blessings, herbal charms, moon-cycle rituals, and traditional-inspired practices for reconnecting with the rhythms of creation.
-
 Here are nine of the most potent fertility herbs in witchcraft and folklore, passed down through stories, spells, and the hands of wise women.
 
 ## 1. Raspberry Leaf (*Rubus idaeus*)
