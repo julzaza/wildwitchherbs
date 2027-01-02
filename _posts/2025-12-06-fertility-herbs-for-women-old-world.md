@@ -6,10 +6,10 @@ categories: [herbal-magic, folklore-ancestral]
 tags: [fertility herbs, women’s magic, womb magic, folklore, witchcraft, herbal fertility]
 
 
-image_mobile: /assets/images/heroes/fertility-herbs-for-women-old-world/800x1000px-woman-posing-while-holding-bouquet-lavender.webp
-image_desktop_1280: /assets/images/heroes/fertility-herbs-for-women-old-world/1280x450px-woman-posing-while-holding-bouquet-lavender.webp
-teaser: /assets/images/heroes/fertility-herbs-for-women-old-world/800x1000px-woman-posing-while-holding-bouquet-lavender.webp
-image_alt: "young woman with red hair holding lavender herbal bouquet, light purple background"
+image_mobile: /assets/images/heroes/menstrual-blood-earth-ritual/800x1000px-red-floral-embroidery-linen3.webp
+image_desktop_1280: /assets/images/heroes/menstrual-blood-earth-ritual/1280x400px-ukrainian-embroidery-red-thread-on-linen-birds-florals3.webp
+teaser: /assets/images/heroes/menstrual-blood-earth-ritual/800x1000px-red-floral-embroidery-linen3.webp
+image_alt: "Ukrainian embroidery red thread on linen birds and florals"
 featured: true
 
 
