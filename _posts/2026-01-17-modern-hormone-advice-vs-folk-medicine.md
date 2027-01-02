@@ -1,8 +1,9 @@
+
 ---
 layout: single
 title: "Why Modern Hormone Advice Differs From European Folk Medicine"
-excerpt: "Modern hormone advice treats women as systems to be controlled. Folk medicine treated women as processes unfolding over time."
-description: "An evidence-based, folklore-grounded analysis of how modern hormone advice diverges from traditional women’s medicine—and why many women feel worse following contemporary protocols."
+excerpt: "Modern hormone care often focuses on symptoms and measurable changes. European folk medicine more often framed women's health through life stages, local customs, and the rhythms of everyday life."
+description: "An evidence-conscious look at differences between modern hormone care and European folk medicine, including women's life stages, historical herbal practices, and the limits of both approaches."
 categories:
   - folklore-ancestral
   - natural-healing
@@ -11,202 +12,159 @@ tags:
   - folk medicine women
   - perimenopause
   - menstrual health
-  - herbal wisdom
-    
+  - herbal history
 faq:
-  - question: "Why does modern hormone advice often contradict traditional medicine?"
-    answer: "Modern hormone protocols focus on controlling numbers and symptoms, while traditional folk medicine emphasized supporting natural life stage transitions and respecting the body’s cycles."
-
+  - question: "Why does modern hormone advice differ from traditional folk medicine?"
+    answer: "Modern clinical care uses physiology, research, diagnosis, and treatment guidelines. Folk medicine developed through local experience, inherited customs, religious beliefs, and practical care. They ask different questions and should not be treated as interchangeable systems."
   - question: "Did traditional cultures understand female hormonal patterns?"
-    answer: "Yes, functionally. Even without chemical knowledge, folk systems recognized cyclical changes, thresholds, and transitions, and applied herbs, rituals, and diet accordingly."
+    answer: "They did not describe hormones in modern scientific terms, but many communities observed menstruation, pregnancy, childbirth, and ageing as recurring bodily and social transitions. The explanations and practices varied widely."
+  - question: "Did folk medicine always welcome menopause and menstrual changes?"
+    answer: "No. Historical attitudes were mixed. Some customs gave older women authority or new social roles, while other beliefs treated reproductive changes with fear, stigma, or suspicion."
+  - question: "Can folk practices be used alongside modern medical care?"
+    answer: "Some low-risk cultural practices may offer meaning, comfort, or community support. Herbs can also interact with medicines or be unsafe in pregnancy and other circumstances, so traditional use is not proof of safety or effectiveness."
+  - question: "Does modern hormone treatment try to make every woman hormonally identical?"
+    answer: "No. Modern care is varied and should be based on a person's symptoms, health history, preferences, and clinical evidence. Some treatments regulate or suppress particular processes; others replace hormones or address specific symptoms."
+---
 
-  - question: "Why do some women feel worse when following modern hormone advice?"
-    answer: "Because modern protocols can suppress natural signals and fluctuations, disrupting timing and removing the contextual support that folk medicine provided for each life stage."
+Modern hormone advice often begins with measurable things: hormone levels, bleeding patterns, symptoms, diagnoses, and treatment options.
 
-  - question: "How did folk medicine treat women differently at each life stage?"
-    answer: "Folk medicine assigned herbs, dietary practices, and rituals based on maidenhood, fertility, perimenopause, and elderhood, respecting changing needs rather than enforcing uniform hormonal balance."
+European folk medicine began somewhere else. It grew out of household practice, midwifery, local plant knowledge, religious customs, and observations passed between generations. It often understood menstruation, pregnancy, childbirth, and ageing as distinct stages of life.
 
-  - question: "Can modern women benefit from integrating folk approaches?"
-    answer: "Yes. Understanding timing, life stage, and natural transitions allows women to use herbs, rituals, and lifestyle practices alongside modern medicine for better support without replacing clinical care."
+These approaches are not simply opposites. They developed in different worlds and used different ways of explaining the body. Modern medicine can investigate physiology in ways historical healers could not. Folk traditions, meanwhile, can show how communities understood bodily change within family, work, belief, and everyday life.
+
+The difference is worth exploring, provided we do not romanticize the past or reduce modern medicine to a single philosophy.
+
+This broader view of women's changing needs is also explored in **[Women’s Herbal Life Stages in Folk Medicine](/womens-herbs-life-stages-folk-medicine/)**.
 
 ---
 
-A large part of modern hormone medicine is built around measurement, symptom management, and physiological control. 
+## Folk Medicine Observed Life Stages
 
-Traditional folk medicine approached women's reproductive lives differently: it often organized care around timing, life stage, transition, and circumstance.
+Traditional European communities did not have a shared medical system. Practices differed by region, class, religion, access to practitioners, and the knowledge of individual households.
 
-This is not inherently harmful, but it is **philosophically opposite** to how women were treated for thousands of years.
+Still, many communities recognized important transitions in a woman's life:
 
-Folk medicine did not seek hormonal sameness.  
-It expected fluctuation.  
-It anticipated **cycles, thresholds, and transitions** as essential parts of a woman’s life.
+- **Puberty:** the arrival of menstruation marked a bodily and often social transition.
+- **Menstruation:** bleeding was surrounded by local rules, remedies, restrictions, and beliefs.
+- **Pregnancy and childbirth:** women relied on family knowledge, experienced birth attendants, religious customs, and practical care.
+- **The end of menstruation:** older age could bring changes in household responsibilities and social standing, although attitudes varied.
 
-This approach only makes sense when women are understood as moving through distinct physiological and social phases. This worldview across cultures is explored in **[Women’s Herbal Life Stages in Folk Medicine](/womens-herbs-life-stages-folk-medicine/)**.
+These stages were not always celebrated. Menstruation could be treated as polluting or dangerous. Childbirth carried serious risks. Older women could be respected for their experience, but they could also face suspicion and exclusion.
 
----
+Folk medicine was not one consistent philosophy. It contained care and knowledge, but also fear, inequality, and practices that could cause harm.
 
-## Folk Medicine Treated Change as Inevitable
+## Balance vs. Timing: Different Ways of Thinking
 
-Across cultures:
-- puberty was disruptive  
-- fertility was exhausting  
-- perimenopause was dangerous  
-- elderhood was powerful  
+Modern clinical care asks questions that can be tested: What is causing the symptom? Is there an underlying condition? What are the likely benefits and risks of treatment?
 
-None of these experiences were meant to feel “normal.”  
-They were meant to be **navigated with care, ritual, and herbal support**.
+Folk medicine often worked through a different set of questions: What has changed? What happened before the symptom began? What is customary at this stage of life? Which local remedy or ritual is believed to help?
 
-Modern hormone advice, by contrast, often **suppresses signals**:
-- stopping bleeding early  
-- suppressing ovulation long-term  
-- flattening emotional variation  
-- overriding heat, sweat, insomnia  
+Timing mattered in many traditional practices. A remedy used during pregnancy might be avoided at another time. A plant associated with childbirth might have a separate role in household protection. Such customs were shaped by inherited experience and belief, not by a modern understanding of hormones.
 
-Folk medicine saw these as **messages**, not malfunctions. They informed timing, treatment, and spiritual protection.
+This does not mean folk practitioners understood endocrine processes or that their timing rules were medically correct. It means they often placed bodily experiences within a wider account of age, season, family, work, and ritual.
 
----
+European customs surrounding preparation for conception offer one example of this wider approach. See **[European Traditions of Preparing the Womb](/preparing-the-womb-european-tradition/)**.
 
-## Balance vs Timing: The Philosophical Divide
+## Herbs Were Not Used in the Same Way at Every Stage
 
-Modern systems aim for balance.  
-Folk systems prioritized **right action at the right time**.
+Herbal knowledge was local and specific. The same plant could have different meanings in different regions, and a plant's reputation in folklore does not establish that it was effective or safe.
 
-In traditional systems, even fertility support was temporary and conditional, not continuous. **[Fertility Herbs for Women](/fertility-herbs-women-world-witchcraft/)** were used only at specific moments rather than as permanent hormonal interventions.
- 
-A herb used too early could harm; too late, it might be useless.  
-Even diet and daily practices were adjusted to life stage, season, and circumstance.
+Some traditions used bitter plants in digestive preparations. Others associated particular herbs with menstruation, childbirth, protection, or the household. These uses should not be collapsed into a universal rule that bitters were avoided during menstruation and introduced after menopause. That claim needs region-specific evidence.
 
-This is evident in classical Chinese medicine, where menstrual irregularity was **not viewed as a pathology**. Physicians considered **seasonal qi, age, and life context**, prescribing herbs to align internal rhythms rather than flatten them. Time was always a partner, not an enemy.
+The important historical point is that herbal practice was often conditional. Knowledge keepers considered the person, the situation, and the custom surrounding a plant. Modern readers should not turn those customs into self-treatment instructions.
 
-**[European Traditions of Preparing the Womb](/preparing-the-womb-european-tradition/)** before conception show this principle particularly clearly: preparation came before conception, and fertility was treated as a process unfolding over time rather than a condition to be permanently maintained.
+The relationship between plant knowledge and prohibition is explored in **[Herbs Forbidden for Women in Traditional Medicine & Folklore](/forbidden-herbs-for-women/)**.
 
----
+## Folklore in Practice: What the Sources Can Tell Us
 
-## Example: Bitters & Blood
+Historical examples are useful, but they need to be described carefully. A story about a plant, a ritual intended to protect a woman, and a documented treatment for a menstrual condition are three different kinds of evidence.
 
-Modern advice often promotes bitters continuously.  
+### Balkan traditions: protection and vulnerable thresholds
 
-Folk medicine restricted bitters:
-- avoided during heavy bleeding years  
-- introduced at threshold years  
-- emphasized post-menopause  
+South-Eastern European folklore contains accounts of fairies, witches, and other beings associated with dangerous boundaries: birth, illness, marriage, and the spaces around the home. Éva Pócs examines these beliefs and the ways communities understood supernatural danger.
 
-**Timing mattered more than dosage**. Herbs were part of a larger system: spiritual, social, and physiological.
+Such material helps explain why protection, household ritual, and plant symbolism could become part of women's lives. It does not, by itself, prove that women routinely carried mugwort or juniper to regulate fertility or protect themselves during perimenopause.
 
-This same logic of restriction applied across gender and role, where certain plants were deliberately limited or prohibited. **[Herbs Forbidden for Women in Traditional Medicine & Folklore](/forbidden-herbs-for-women/)** tells you which ones to look out for. 
+These beliefs also appear in customs surrounding attraction, marriage, and reproduction. See **[Balkan Love Magic: What Was Done and Why It Was Feared](/balkan-love-magic-folklore)**.
 
----
+### Chinese medicine: cycles and context
 
-## Folklore in Action: Global Examples
+Classical Chinese medical writing developed its own accounts of menstruation, fertility, ageing, and bodily change. These ideas were not the same as European folk medicine, and they should not be presented as evidence for a single global tradition.
 
-To understand how folk medicine perceived female change, we can look at **documented, cross-cultural examples**:
+Paul Unschuld's work on Chinese medicine provides historical context for the theories and institutions through which Chinese physicians interpreted health. It is more accurate to say that these systems used their own frameworks for age, constitution, and bodily patterns than to claim that they simply viewed menstrual irregularity as a message rather than a disorder.
 
-- **European Witch Lore (Hutton, *The Witch*)**  
+### Japan: menopause and social meaning
 
-  Women with unusual bleeding patterns were sometimes **feared for their liminal power**.
+Margaret Lock's *Encounters with Aging: Mythologies of Menopause in Japan* compares cultural understandings of menopause, including the ways women's experiences are shaped by social expectations.
 
-  Midwives were consulted not to normalize cycles but to **guide women through dangerous thresholds**.
+The work is a reminder that menopause is not experienced or interpreted in a cultural vacuum. It does not support a simple claim that Edo-period Japanese women were generally feared for spiritual energy or routinely welcomed as keepers of ancestral wisdom. Those claims would need more specific historical evidence.
 
-  Scottish midwives kept **rue and yarrow** to ward off spirits that might drain strength during menstruation or perimenopause.
+### Ayurveda: a distinct medical tradition
 
-  ---
+Ayurvedic texts discuss women's reproductive health within a broader medical system. Dominik Wujastyk's *The Roots of Ayurveda* offers a source for the history of classical Ayurvedic medicine.
 
-- **Balkan Fairies and Threshold Women (Pócs, *Fairies and Witches at the Boundary of South-Eastern Europe*)**  
+It is important not to describe every Ayurvedic herb as a hormone treatment or to claim that a particular plant was used specifically for modern perimenopausal symptoms without a direct source. Historical categories and modern endocrine language are not interchangeable.
 
-  Women carried **mugwort or juniper pouches** to protect against intrusive fairies that could disrupt fertility or vitality.
+### European midwives and household healers
 
-  These practices were functional, encoded into daily life, and **intertwined herbal care with spiritual vigilance**.
+Women provided much reproductive care in early modern Europe, drawing on experience, texts, inherited recipes, and local networks. But their knowledge was neither uniform nor always more effective than the medicine around them.
 
-  These fears of uncontrolled female power also surface in binding rites and fertility workings surrounding marriage and reproduction, documented in **[Balkan Love Magic: What Was Done and Why It Was Feared](/balkan-love-magic-folklore)**.
-
-  ---
-
-- **Chinese Medicine (Unschuld, *Medicine in China*)**
-  
-  Irregular cycles were **read as messages**, not disorders.
-
-  Herbs were prescribed contextually, respecting natural fluctuations, and interventions shifted across seasons, life stages, and personal constitution.
+Barbara Ehrenreich and Deirdre English's *Witches, Midwives, and Nurses* is an influential account of women's healing and the professionalization of medicine. It should be read as a critical historical interpretation, not as proof that midwives had superior knowledge of hormones or consistently treated symptoms as natural signals.
 
 ---
 
-- **Japanese Menopause Myths (Lock, *Encounters with Aging*)**  
+## What Modern Hormone Care Actually Does
 
-  Edo-period women entering menopause were sometimes **feared for disruptive spiritual energy**, while others were welcomed as **keepers of ancestral wisdom**.
+There is no single modern hormone protocol. Clinical care can include investigation of abnormal bleeding, treatment of specific conditions, hormonal contraception, menopausal hormone therapy, and non-hormonal options.
 
-  Physiological changes coincided with socially valuable liminal roles.
+Some treatments intentionally change a cycle or reduce a symptom. Others replace hormones that have declined. Whether a treatment is appropriate depends on the person's health, symptoms, medical history, and preferences.
 
-  ---
+It is therefore misleading to say that modern medicine always suppresses natural change or tries to make every woman hormonally identical. Good clinical care should explain the purpose of a treatment, its likely benefits, its risks, and the alternatives.
 
-- **American Midwifery (Davis-Floyd, *Birth as an American Rite of Passage*)**  
+The useful question is not whether modern medicine or folk medicine is right in general. It is what a particular practice was intended to do, what evidence supports it, and whether it is safe for the person considering it.
 
-  Perimenstrual and perimenopausal women were given ceremonial roles: **dreaming, divining, teaching young women**. As well as access to tonics for **endurance, blood, and nervous strength**.
+## Why Some Women Feel Unheard
 
-  Transition phases were **socially functional, not clinical failures**.
+A woman may feel dismissed when a consultation focuses only on a test result and not on the effect of symptoms on her daily life. She may also find that a treatment addresses one symptom while leaving others unresolved.
 
-  ---
+That experience deserves to be taken seriously. But it does not show that treatment itself is harmful, or that historical remedies would have worked better.
 
-- **Ayurveda (Wujastyk, *The Roots of Ayurveda*)**  
+A more complete conversation considers:
 
-  Herbs and diet were aligned with reproductive cycles and hormonal shifts.
+- the symptoms and how they affect daily life
+- the person's age and stage of life
+- possible causes that need investigation
+- the benefits and risks of available treatments
+- personal preferences and cultural practices
 
-  Shatavari (*Asparagus racemosus*) supported vitality and spiritual readiness during perimenopause, **without suppressing natural changes**.
-
-  ---
-
-- **Midwives and Nurses in Early Modern Europe (Ehrenreich & English, *Witches, Midwives, and Nurses*)**  
-
-  Herbal skill often surpassed hormonal management.
-
-  Midwives recognized that fatigue, hot flashes, or irregular cycles were **natural signals**, and their interventions emphasized **prevention, support, and ritual protection**, not artificial normalization.
-
----
-
-These examples reveal a **central principle** across continents and eras: traditional medicine treated women as **processes unfolding over time**, not systems to be artificially stabilized. 
-
-Hot flashes, irregular bleeding, and mood changes were **messages to navigate**, not failures to correct.
-
----
-
-## Why Women Feel Worse Now
-
-Modern systems often:
-- stabilize when the body should be transitioning  
-- stimulate when energy should be conserved  
-- silence when protection is needed  
-
-Folk medicine **expected and respected instability**, planning around it with herbs, rituals, and community practices.
-
----
+Folk traditions can offer language, ritual, and a sense of continuity. They cannot replace assessment of heavy bleeding, severe pain, persistent symptoms, or other possible signs of illness.
 
 ## This Is Not Nostalgia
 
-Traditional systems had limits.  
-They lacked modern emergency medicine.  
+Traditional medicine had limits. It developed before modern diagnostic tools, clinical trials, antibiotics, and emergency care. Some remedies were ineffective; others were dangerous. Women did not always have control over the treatments or customs imposed on them.
 
-Yet they had a **precise understanding of female time**.  
-Modern advice is powerful, but often blind to rhythm.
+Yet historical traditions remain worth studying. They show that reproductive health was never only a matter of isolated symptoms. It was also shaped by family structures, labour, religion, local knowledge, and the meaning a community gave to different stages of life.
 
-For women who want to explore this principle as a structured practice rather than simply read about it, I created a **[4-Month Folk Fertility Program](https://wildwitchherbs.gumroad.com/l/fertility-magic)** based on the same ideas of timing, preparation, ritual, and gradual progression. 
+The aim is not to return to the past. It is to understand it without turning folklore into medical evidence.
+
+For readers interested in a structured, folklore-inspired approach to fertility customs, the **[Fertility Magic: The 4-Month Folk System](/fertility-magic-4-month-folk-system/)** explores timing, preparation, symbolism, and ritual as cultural practices. It is not a fertility treatment or a substitute for medical care.
+
+## What Thoughtful Integration Can Look Like
+
+Integration does not mean treating an old remedy as equivalent to a tested treatment. It means making room for cultural meaning and personal practice while being clear about evidence and safety.
+
+That might include learning the history of a household custom, keeping a seasonal ritual, recording changes in symptoms, or using a harmless practice that brings comfort. Herbs require more caution: they can have side effects, interact with medicines, and be unsuitable during pregnancy or for particular health conditions.
+
+The most useful lesson from folk history may be its attention to context. A woman's experience is shaped by more than a number on a laboratory report. Modern medicine is strongest when it takes that whole experience seriously.
+
+In many European communities, transitions were also marked through social customs, courtship, and family ritual. **[Traditional Courtship and Love Rites](/balkan-courtship-love-rites/)** explores one part of that wider world.
 
 ---
 
-## What Integration Looks Like
+## References & Further Reading
 
-- Not rejection.  
-- Not romanticization.  
-
-Herbs, rituals, and social structures were designed to **support transitions, not flatten them**.
-
-In many cultures, transitions were also socially managed through ritual and courtship structures rather than medical suppression, as seen in **[Traditional Courtship and Love Rites](/balkan-courtship-love-rites/)**.
-
----
-
-## References & Sources
-
-- Hutton, Ronald — *The Witch*  
-- Pócs, Éva — *Fairies and Witches at the Boundary of South-Eastern Europe*  
-- Unschuld, Paul — *Medicine in China*  
-- Lock, Margaret — Encounters with Aging: Mythologies of Menopause in Japan  
-- Davis-Floyd, Robbie — Birth as an American Rite of Passage  
-- Wujastyk, Dominik — *The Roots of Ayurveda*  
-- Ehrenreich & English — *Witches, Midwives, and Nurses*  
+- Ehrenreich, Barbara, and Deirdre English. *Witches, Midwives, and Nurses: A History of Women Healers*.
+- Lock, Margaret. *Encounters with Aging: Mythologies of Menopause in Japan*.
+- Pócs, Éva. *Fairies and Witches at the Boundary of South-Eastern Europe*.
+- Unschuld, Paul U. *Medicine in China: A History of Ideas*.
+- Wujastyk, Dominik. *The Roots of Ayurveda*.
