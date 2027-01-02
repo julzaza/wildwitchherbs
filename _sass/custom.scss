@@ -918,3 +918,13 @@ html, body {
   .page__footer-follow .social-icons { gap: 0.55rem 1.1rem; }
   .page__footer-follow .social-icons li a { font-size: 0.86rem; }
 }
+
+
+/* Keep footer wording in natural title/sentence case */
+.page__footer,
+.page__footer a,
+.page__footer-follow,
+.page__footer-follow .social-icons li,
+.page__footer-copyright {
+  text-transform: none !important;
+}
