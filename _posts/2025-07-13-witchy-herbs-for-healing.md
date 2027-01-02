@@ -325,8 +325,8 @@ Yes, when used responsibly. Respecting traditional knowledge about timing, dosag
 While witchy healing herbs have been used for centuries, they are potent plants and can affect the body and mind in different ways. Always:
 
 - **Consult a qualified herbalist or healthcare provider** before using herbs medicinally, especially if you are pregnant, nursing, taking medications, or have chronic health conditions.  
-- **Use proper dosages and preparations**—some herbs, like comfrey or sweet wormwood, can be toxic if misused internally.  
-- **Respect timing and tradition**—many herbs were used in alignment with moon cycles, seasonal changes, or ritual practice, which can influence their effectiveness.  
-- **Start slowly**—introduce one herb at a time to observe its effects on your body, emotions, and energy.  
+- **Use proper dosages and preparations**: some herbs, like comfrey or sweet wormwood, can be toxic if misused internally.  
+- **Respect timing and tradition**: many herbs were used in alignment with moon cycles, seasonal changes, or ritual practice, which can influence their effectiveness.  
+- **Start slowly**: introduce one herb at a time to observe its effects on your body, emotions, and energy.  
 
 Remember: these herbs are tools for wellness, ritual, and spiritual work, not substitutes for professional medical care. Using them mindfully ensures both safety and the preservation of ancestral knowledge.
