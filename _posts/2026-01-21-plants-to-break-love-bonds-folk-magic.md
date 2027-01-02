@@ -215,7 +215,7 @@ Balkan traditions provide particularly rich documentation of attraction and love
 
 Modern witchcraft often emphasizes summoning love. Older traditions understood something harder: sometimes love must be unmade.
 
-Plants that rot, sting, burn, or repel were respected for their ability to close doors—not open them. Not every bond is meant to survive. And not every ending is a curse.
+Plants that rot, sting, burn, or repel were respected for their ability to close doors, not open them. Not every bond is meant to survive. And not every ending is a curse.
 
 ---
 
