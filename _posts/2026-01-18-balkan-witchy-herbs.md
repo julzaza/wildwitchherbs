@@ -104,7 +104,7 @@ Mugwort was used for:
 
 Girls placed it under pillows to dream of future husbands. Travelers carried it sewn into clothing. Its connection to solstice rites appears in **[Solstice Dreaming with Mugwort & Wormwood](/solstice-dreaming-mugwort-wormwood/)**.
 
-Mugwort is one of the oldest doorway herbs for altered states. For the deeper folklore of trance plants, divination herbs, and visionary work across Balkan village magic, see **[Visionary and Trance Plants in Balkan Folk Magic](/home-protection-herbal-rituals-guide/)**.
+Mugwort is one of the oldest doorway herbs for altered states. For the deeper folklore of trance plants, divination herbs, and visionary work across Balkan village magic, see **[Visionary and Trance Plants in Balkan Folk Magic](/visionary-trance-plants-balkan-magic/)**.
 
 ---
 
@@ -120,7 +120,7 @@ Used for:
 
 In many villages, rue was believed to “burn” if carried too long or too close to the body, a warning repeated across Balkan folk medicine.
 
-To learn how to use rue properly to protect your home, get the **[Folk Guide to Household Boundary Defense](/visionary-trance-plants-balkan-magic/)**. 
+To learn how to use rue properly to protect your home, get the **[Folk Guide to Household Boundary Defense](/home-protection-herbal-rituals-guide/)**. 
 
 ---
 
