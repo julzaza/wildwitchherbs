@@ -15,6 +15,13 @@ tags:
 excerpt: "Balkan love magic was not romantic. It was feared, bodily, and often dangerous—rooted in obsession, binding, and survival."
 description: "A factual exploration of Balkan love magic across Serbia, Romania, Bulgaria, and Macedonia—documenting real practices, fears, and consequences."
 
+image_mobile: /assets/images/heroes/balkan-love-magic-folklore/800x1000px-herbs-in-hands.webp
+image_desktop_1280: /assets/images/heroes/balkan-love-magic-folklore/1280x400px-herbs-in-hands.webp
+image_alt: "Herbs in a female hand"
+teaser: /assets/images/heroes/balkan-love-magic-folklore/800x1000px-herbs-in-hands.webp
+image_overlay: 0.2
+featured: true
+
 faq:
   - question: "Was Balkan love magic actually dangerous?"
     answer: "Yes. In Balkan folklore, love magic was feared for causing obsession, physical decline, madness, and spiritual contamination. It was not viewed as symbolic or harmless."
